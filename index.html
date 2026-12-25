@@ -2,1350 +2,1542 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="LErWa3wpmLRbx4lWKcJThTmeHNT2BccmgE7W69BZJeE" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080812">
+<meta name="description" content="BuildWithAaditya — modern responsive websites, landing pages and digital experiences by Aaditya.">
+<meta name="author" content="Aaditya"><meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:title" content="BuildWithAaditya | Creative Developer">
+<meta property="og:description" content="Modern websites, landing pages and digital experiences by Aaditya.">
+<meta property="og:image" content="profile.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>BuildWithAaditya | Creative Developer</title>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <title>BuildWithAaditya | Website Projects & Digital Creator</title>
-  <meta name="description" content="Explore BuildWithAaditya, my website projects, AI-assisted web development journey and website services for businesses and coaching institutes.">
-  <meta name="keywords" content="BuildWithAaditya, Aaditya portfolio, website design, business website, coaching website, UtilityBox India, UtsavSandesh">
-  <meta name="author" content="Aaditya">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0b1020">
-  <meta property="og:title" content="BuildWithAaditya | Digital Projects">
-  <meta property="og:description" content="Explore my projects, website services and learning journey.">
-  <meta property="og:type" content="website">
-
-  <!-- Replace YOUR-USERNAME with your GitHub username -->
-  <link rel="canonical" href="https://YOUR-USERNAME.github.io/">
-  <meta property="og:url" content="https://YOUR-USERNAME.github.io/">
-
-  <!-- BA favicon -->
- <link rel="icon" href="./profile.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b1020;
-      --surface: #11182b;
-      --surface2: #171f35;
-      --text: #f4f6ff;
-      --muted: #a2acc4;
-      --line: rgba(255,255,255,.10);
-      --purple: #a395ff;
-      --cyan: #5bdcff;
-      --green: #69e3a3;
-      --radius: 20px;
-      --max-width: 1120px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: "DM Sans", sans-serif;
-      line-height: 1.7;
-      transition: background .2s, color .2s;
-    }
-
-    body.light {
-      color-scheme: light;
-      --bg: #f5f7ff;
-      --surface: #fff;
-      --surface2: #edf0ff;
-      --text: #151a2b;
-      --muted: #606b83;
-      --line: rgba(20,30,60,.12);
-      --purple: #674fe8;
-      --cyan: #008ab7;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    button, input, textarea, select { font: inherit; }
-    button { cursor: pointer; }
-    img { max-width: 100%; display: block; }
-
-    a:focus-visible, button:focus-visible,
-    input:focus-visible, textarea:focus-visible,
-    select:focus-visible {
-      outline: 2px solid var(--cyan);
-      outline-offset: 4px;
-    }
-
-    .container {
-      width: min(var(--max-width), 91%);
-      margin-inline: auto;
-    }
-
-    .section { padding: 82px 0; }
-    .section-alt { background: var(--surface); }
-
-    h1, h2, h3, .brand {
-      font-family: "Space Grotesk", sans-serif;
-      line-height: 1.2;
-    }
-
-    h1 {
-      font-size: clamp(2.7rem, 6.5vw, 5.2rem);
-      letter-spacing: -2.5px;
-    }
-
-    h2 {
-      font-size: clamp(2rem, 4.5vw, 3rem);
-      letter-spacing: -1px;
-    }
-
-    h3 { font-size: 1.2rem; }
-    p { color: var(--muted); }
-
-    .gradient {
-      color: var(--purple);
-      background: linear-gradient(105deg, var(--purple), var(--cyan));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .eyebrow {
-      display: block;
-      margin-bottom: 12px;
-      color: var(--cyan);
-      text-transform: uppercase;
-      font-weight: 700;
-      font-size: .76rem;
-      letter-spacing: 2px;
-    }
-
-    .section-head {
-      margin-bottom: 32px;
-      max-width: 720px;
-    }
-
-    .section-head p { margin-top: 12px; }
-
-    /* Navigation */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--bg);
-      background: color-mix(in srgb, var(--bg) 90%, transparent);
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .nav {
-      min-height: 74px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .brand span { color: var(--purple); }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .nav-links a {
-      font-size: .87rem;
-      color: var(--muted);
-    }
-
-    .nav-links a:hover { color: var(--cyan); }
-
-    .nav-actions { display: flex; gap: 9px; }
-
-    .icon-btn, .menu-btn {
-      width: 41px;
-      height: 41px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: var(--surface);
-      color: var(--text);
-    }
-
-    .menu-btn { display: none; }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 18px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: .9rem;
-      transition: transform .2s, border-color .2s;
-    }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .btn-primary {
-      border-color: transparent;
-      color: #101225;
-      background: linear-gradient(110deg, var(--purple), var(--cyan));
-    }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-    }
-
-    /* Hero */
-    .hero {
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 45px;
-      align-items: center;
-      padding-top: 83px;
-      padding-bottom: 90px;
-      min-height: 610px;
-    }
-
-    .profile-photo {
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 3px solid #22d3ee;
-  box-shadow: 0 0 25px #22d3ee55;
+<style>
+:root{
+  --bg:#080812;
+  --panel:#11111f;
+  --panel2:#18182b;
+  --text:#f7f5ff;
+  --muted:#a5a2bb;
+  --purple:#9b70ff;
+  --cyan:#54e8ef;
+  --line:rgba(255,255,255,.1);
+  --shadow:0 25px 80px rgba(0,0,0,.35);
+}
+body.light{
+  --bg:#f5f3fc;
+  --panel:#fff;
+  --panel2:#eeebf8;
+  --text:#171326;
+  --muted:#716c84;
+  --line:rgba(30,20,60,.12);
+  --shadow:0 20px 60px rgba(40,25,90,.1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;transition:background .3s,color .3s;
+}
+a{text-decoration:none;color:inherit}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.container{width:min(1160px,92%);margin:auto}
+.gradient{
+  background:linear-gradient(110deg,#b18aff,#6f8cff 55%,#54e8ef);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.ambient{
+  position:fixed;inset:0;pointer-events:none;z-index:-2;overflow:hidden;
+}
+.ambient:before,.ambient:after{
+  content:"";position:absolute;width:480px;height:480px;
+  border-radius:50%;filter:blur(130px);opacity:.14;
+}
+.ambient:before{background:#803fff;top:-220px;left:-170px}
+.ambient:after{background:#00d9ef;right:-200px;top:35%}
+#bgCanvas{
+  position:fixed;inset:0;width:100%;height:100%;
+  z-index:-1;pointer-events:none;opacity:.48;
 }
 
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: 99px;
-      padding: 7px 12px;
-      margin-bottom: 24px;
-      font-size: .8rem;
-      color: var(--muted);
-    }
-
-    .status-dot {
-      height: 8px;
-      width: 8px;
-      border-radius: 50%;
-      background: var(--green);
-    }
-
-    .hero h1 span { display: block; }
-
-    .hero-copy {
-      font-size: 1.02rem;
-      max-width: 580px;
-      margin: 22px 0 26px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-top: 24px;
-    }
-
-    .social-links a {
-      color: var(--muted);
-      font-size: .87rem;
-    }
-
-    .social-links a:hover { color: var(--cyan); }
-
-    .hero-art {
-      min-height: 390px;
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      position: relative;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(163,149,255,.25), transparent 40%),
-        radial-gradient(circle at 80% 80%, rgba(91,220,255,.16), transparent 45%),
-        var(--surface);
-    }
-
-    .orb {
-      height: 205px;
-      width: 205px;
-      border: 1px solid rgba(163,149,255,.6);
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: radial-gradient(circle, rgba(163,149,255,.18), transparent 70%);
-      position: relative;
-    }
-
-    .orb::before, .orb::after {
-      content: "";
-      position: absolute;
-      inset: -25px;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-    }
-
-    .orb::after {
-      inset: -49px;
-      border-style: dashed;
-    }
-
-    .orb strong {
-      font: 700 4.2rem "Space Grotesk", sans-serif;
-    }
-
-    .float-card {
-      position: absolute;
-      border: 1px solid var(--line);
-      background: var(--surface2);
-      border-radius: 13px;
-      padding: 11px 13px;
-      font-size: .8rem;
-      font-weight: 700;
-      box-shadow: 0 12px 35px rgba(0,0,0,.14);
-    }
-
-    .float-card small {
-      display: block;
-      font-weight: 400;
-      color: var(--muted);
-    }
-
-    .float-a { top: 25px; left: 18px; }
-    .float-b { bottom: 25px; right: 15px; }
-    .float-c { top: 47%; right: 12px; }
-
-    /* Panels and About */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-    }
-
-    .panel {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: var(--radius);
-      padding: 27px;
-    }
-
-    .panel p + p { margin-top: 13px; }
-    .panel h3 { margin-bottom: 13px; }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 18px;
-    }
-
-    .tag {
-      font-size: .78rem;
-      padding: 6px 10px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--surface2);
-      color: var(--muted);
-    }
-
-    /* Projects */
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 24px;
-    }
-
-    .filter-btn {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--muted);
-      border-radius: 10px;
-      padding: 9px 14px;
-    }
-
-    .filter-btn.active {
-      background: var(--purple);
-      color: #fff;
-      border-color: var(--purple);
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .project-card {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      border-radius: var(--radius);
-      padding: 23px;
-      display: flex;
-      flex-direction: column;
-      min-height: 310px;
-      transition: transform .2s, border-color .2s;
-    }
-
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--purple);
-    }
-
-    .project-icon {
-      height: 49px;
-      width: 49px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: linear-gradient(135deg, rgba(163,149,255,.22), rgba(91,220,255,.15));
-      font-size: 1.45rem;
-      margin-bottom: 17px;
-    }
-
-    .project-card p {
-      margin: 11px 0 16px;
-      font-size: .89rem;
-      flex: 1;
-    }
-
-    .project-status {
-      font-size: .75rem;
-      color: var(--cyan);
-      margin-bottom: 13px;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 18px;
-    }
-
-    .text-link {
-      color: var(--cyan);
-      font-size: .84rem;
-      font-weight: 700;
-    }
-
-    .text-link:hover { text-decoration: underline; }
-
-    /* Services */
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .service-card {
-      padding: 25px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--surface);
-    }
-
-    .service-icon {
-      font-size: 1.7rem;
-      margin-bottom: 15px;
-    }
-
-    .service-card p {
-      font-size: .9rem;
-      margin: 11px 0 16px;
-    }
-
-    .service-card ul {
-      padding-left: 19px;
-      color: var(--muted);
-      font-size: .85rem;
-    }
-
-    .service-card li { margin: 6px 0; }
-
-    .price-note {
-      padding: 19px 22px;
-      margin-top: 20px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: var(--surface);
-      font-size: .9rem;
-    }
-
-    /* Process */
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
-
-    .process-card {
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 20px;
-      background: var(--surface);
-    }
-
-    .step-number {
-      color: var(--cyan);
-      font-weight: 800;
-      font-size: .8rem;
-    }
-
-    .process-card h3 {
-      margin: 10px 0;
-      font-size: 1.05rem;
-    }
-
-    .process-card p { font-size: .84rem; }
-
-    /* Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: 22px;
-    }
-
-    .contact-list {
-      display: grid;
-      gap: 13px;
-      margin-top: 22px;
-    }
-
-    .contact-item {
-      border: 1px solid var(--line);
-      background: var(--surface2);
-      border-radius: 13px;
-      padding: 13px;
-    }
-
-    .contact-item strong {
-      display: block;
-      font-size: .85rem;
-    }
-
-    .contact-item span {
-      color: var(--muted);
-      font-size: .82rem;
-      overflow-wrap: anywhere;
-    }
-
-    .contact-form { display: grid; gap: 14px; }
-
-    .contact-form label {
-      color: var(--muted);
-      font-size: .85rem;
-    }
-
-    .contact-form input,
-    .contact-form textarea,
-    .contact-form select {
-      display: block;
-      width: 100%;
-      margin-top: 6px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 12px 13px;
-      background: var(--bg);
-      color: var(--text);
-    }
-
-    .contact-form textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    .form-note { font-size: .77rem; }
-
-    .cta {
-      text-align: center;
-      border: 1px solid var(--line);
-      border-radius: 25px;
-      padding: 42px 24px;
-      background:
-        radial-gradient(circle at 15% 0%, rgba(163,149,255,.18), transparent 45%),
-        var(--surface);
-    }
-
-    .cta p {
-      margin: 13px auto 23px;
-      max-width: 620px;
-    }
-
-    .cta-buttons {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    footer {
-      padding: 25px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: .82rem;
-      color: var(--muted);
-    }
-
-    .back-top {
-      position: fixed;
-      right: 17px;
-      bottom: 17px;
-      z-index: 50;
-      width: 43px;
-      height: 43px;
-      border: 0;
-      border-radius: 13px;
-      color: #111;
-      background: var(--cyan);
-      display: none;
-    }
-
-    .back-top.show { display: block; }
-
-    @media (max-width: 900px) {
-      .nav-links { gap: 12px; }
-      .nav-links a { font-size: .8rem; }
-      .hero { gap: 25px; }
-      .projects-grid, .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .process-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 680px) {
-      .section { padding: 65px 0; }
-      .nav { min-height: 67px; }
-      .menu-btn { display: grid; }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 67px;
-        left: 0;
-        right: 0;
-        padding: 15px 5%;
-        background: var(--surface);
-        border-bottom: 1px solid var(--line);
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .nav-links.open { display: flex; }
-      .nav-links a { font-size: .95rem; padding: 7px 0; }
-
-      .hero {
-        grid-template-columns: 1fr;
-        padding-top: 55px;
-        min-height: auto;
-      }
-
-      h1 { letter-spacing: -1.5px; }
-      .hero-art { min-height: 325px; }
-      .orb { transform: scale(.78); }
-      .float-a { top: 13px; left: 10px; }
-      .float-b { bottom: 13px; right: 8px; }
-      .float-c { right: 6px; }
-
-      .about-grid, .contact-grid { grid-template-columns: 1fr; }
-
-      .projects-grid,
-      .services-grid,
-      .process-grid { grid-template-columns: 1fr; }
-
-      .project-card { min-height: 280px; }
-      .panel { padding: 21px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; }
-    }
-    
-    .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 20px;
+/* NAVIGATION */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(20px);
+}
+.nav-inner{
+  min-height:74px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
+.logo{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:21px;font-weight:800;letter-spacing:-1px;
+}
+.logo span{color:var(--purple)}
+.nav-links{display:flex;align-items:center;gap:23px}
+.nav-links a{
+  color:var(--muted);font-size:12px;font-weight:700;
+  transition:.2s;
+}
+.nav-links a:hover{color:var(--cyan)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.theme-btn,.menu-btn{
+  height:40px;width:40px;border-radius:12px;
+  border:1px solid var(--line);background:var(--panel);
+  color:var(--text);
+}
+.menu-btn{display:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:9px;padding:13px 19px;border-radius:12px;
+  font-size:12px;font-weight:800;border:1px solid transparent;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.btn-primary{
+  background:linear-gradient(110deg,#986aff,#6953e9);
+  color:#fff;box-shadow:0 9px 30px #8258ff35;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 13px 38px #8258ff55}
+.btn-outline{background:var(--panel);border-color:var(--line);color:var(--text)}
+.btn-outline:hover{border-color:var(--purple);transform:translateY(-3px)}
+
+/* HERO */
+.hero{min-height:690px;padding:75px 0 65px;display:flex;align-items:center}
+/* Keep the WebGL canvas visible and give it a reliable drawing surface. */
+.hero-visual{isolation:isolate;overflow:visible;min-width:0}
+#hero3d{display:block;min-width:100%;min-height:100%;background:radial-gradient(circle,rgba(31,83,145,.22),transparent 65%)}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:25px;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:9px 13px;border:1px solid var(--line);
+  border-radius:30px;background:var(--panel);
+  font-size:10px;letter-spacing:1.5px;font-weight:800;
+  color:var(--cyan);margin-bottom:23px;
+}
+.live-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:#51e7a0;box-shadow:0 0 12px #51e7a0;
+}
+.hero h1{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(45px,6vw,76px);
+  line-height:1.02;letter-spacing:-4px;margin-bottom:22px;
+}
+.hero-desc{
+  max-width:540px;color:var(--muted);
+  line-height:1.9;font-size:15px;
+}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+.socials{display:flex;gap:10px;margin-top:29px}
+.socials a{
+  width:39px;height:39px;display:grid;place-items:center;
+  border:1px solid var(--line);background:var(--panel);
+  border-radius:12px;color:var(--muted);
+  font-size:11px;font-weight:800;transition:.2s;
+}
+.socials a:hover{color:var(--cyan);border-color:var(--cyan)}
+.hero-bottom{
+  display:flex;gap:22px;flex-wrap:wrap;
+  margin-top:35px;color:var(--muted);font-size:11px;
+}
+.hero-bottom strong{color:var(--text)}
+
+.hero-visual{
+  height:490px;position:relative;
+  display:flex;align-items:center;justify-content:center;
+  perspective:1200px;
+}
+#hero3d{
+  position:absolute;inset:0;width:100%;height:100%;
+  z-index:1;touch-action:pan-y;
+}
+.visual-overlay{position:absolute;inset:0;z-index:2;pointer-events:none}
+.orbit{
+  position:absolute;left:50%;top:50%;
+  width:350px;height:350px;border-radius:50%;
+  border:1px solid #a17aff35;
+  transform:translate(-50%,-50%) rotateX(70deg) rotateZ(-15deg);
+  animation:orbitFloat 9s ease-in-out infinite;
+}
+.orbit.two{
+  width:440px;height:440px;border-color:#54e8ef24;
+  transform:translate(-50%,-50%) rotateX(70deg) rotateZ(35deg);
+  animation:orbitFloat2 12s ease-in-out infinite;
+}
+.visual-chip{
+  position:absolute;padding:11px 14px;
+  border-radius:13px;background:#171529dd;
+  color:#fff;border:1px solid #ffffff24;
+  box-shadow:0 15px 35px #0005;
+  font-size:11px;font-weight:800;backdrop-filter:blur(12px);
+}
+.visual-chip.one{top:52px;right:5px;animation:chipOne 4s infinite}
+.visual-chip.two{bottom:65px;left:0;animation:chipTwo 5s infinite}
+.visual-chip.three{top:47%;right:-5px;animation:chipThree 4.5s infinite}
+.visual-chip span{color:var(--cyan)}
+@keyframes chipOne{50%{transform:translateY(-17px)}}
+@keyframes chipTwo{50%{transform:translateY(13px)}}
+@keyframes chipThree{50%{transform:translateY(-12px) rotate(5deg)}}
+@keyframes orbitFloat{
+  50%{transform:translate(-50%,-54%) rotateX(70deg) rotateZ(10deg)}
+}
+@keyframes orbitFloat2{
+  50%{transform:translate(-50%,-46%) rotateX(70deg) rotateZ(-10deg)}
 }
 
-.project-card {
-  min-width: 0;
-  height: 100%;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
+/* PREMIUM POINTER + INTERACTIVE PROJECTS */
+.cursor-glow{position:fixed;left:0;top:0;width:230px;height:230px;border-radius:50%;pointer-events:none;z-index:90;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(155,112,255,.13),rgba(84,232,239,.055) 38%,transparent 72%);transition:opacity .25s;mix-blend-mode:screen}
+@media(hover:hover) and (pointer:fine){body:hover .cursor-glow{opacity:1}}
+.project-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:-8px 0 22px}
+.filter-btn{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:30px;padding:9px 14px;font-size:10px;font-weight:800;transition:.2s}
+.filter-btn.active,.filter-btn:hover{color:#fff;background:linear-gradient(110deg,#986aff,#6953e9);border-color:transparent}
+.project-card.is-hidden{display:none}
+.project-card{cursor:pointer}
+.project-card:focus-visible,.filter-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.globe-hint{position:absolute;left:50%;bottom:29px;transform:translateX(-50%);z-index:3;color:var(--muted);font-size:9px;letter-spacing:.7px;white-space:nowrap;pointer-events:none}
+#globeInfo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;display:none;min-width:150px;padding:12px 15px;border:1px solid #54e8ef66;border-radius:13px;background:#101528ed;color:#fff;text-align:center;box-shadow:0 12px 35px #0007;pointer-events:none}
+#globeInfo strong{display:block;color:#54e8ef;font-size:12px}#globeInfo small{font-size:9px;color:#c6c0df}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feedback-card{padding:23px;border:1px solid var(--line);border-radius:17px;background:var(--panel);min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.feedback-stars{color:#f4c96b;letter-spacing:3px;font-size:13px}
+.feedback-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:15px 0}
+.feedback-author{font-size:11px;font-weight:800}.feedback-author small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+.feedback-note{margin-top:15px;color:var(--muted);font-size:10px;line-height:1.7}
+.contact-form select{width:100%;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);outline:none;font-size:12px}
+.contact-form select:focus{border-color:var(--purple)}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:80;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#20c878;color:#062b1b;font-size:25px;font-weight:900;box-shadow:0 8px 28px #20c87855;transition:.2s}
+.whatsapp-float:hover{transform:translateY(-5px) scale(1.05)}
+
+/* SECTIONS */
+.section{padding:82px 0}
+.section-head{
+  display:flex;align-items:end;justify-content:space-between;
+  gap:20px;margin-bottom:31px;
+}
+.mini-label{
+  color:var(--cyan);font-size:10px;
+  letter-spacing:2px;font-weight:800;margin-bottom:11px;
+}
+.section-head h2{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(29px,4vw,43px);letter-spacing:-1.8px;
+}
+.section-head p{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.8}
+.glass{
+  border:1px solid var(--line);background:var(--panel);
+  border-radius:23px;box-shadow:var(--shadow);
 }
 
-.project-card .project-links {
-  margin-top: auto;
+/* ABOUT */
+.profile-panel{padding:28px}
+.profile-banner{
+  min-height:155px;border-radius:17px;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 75% 25%,#54e8ef99,transparent 22%),
+    radial-gradient(circle at 20% 90%,#9b70ffbb,transparent 38%),
+    linear-gradient(120deg,#201a42,#12263a);
+}
+.profile-banner:after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(130deg,transparent 0 25px,#fff1 26px 27px);
+}
+.profile-main{
+  display:flex;align-items:end;gap:19px;
+  padding:0 20px;margin-top:-47px;position:relative;z-index:2;
+}
+.avatar{
+  width:105px;height:105px;border-radius:25px;
+  border:5px solid var(--panel);object-fit:cover;background:#242039;
+}
+.profile-heading{padding-bottom:8px}
+.profile-heading h3{font:700 24px 'Space Grotesk',sans-serif}
+.profile-heading p{font-size:12px;color:var(--muted);margin-top:5px}
+.profile-content{
+  display:grid;grid-template-columns:1.2fr .8fr;
+  gap:25px;padding:27px 20px 10px;
+}
+.profile-content h3{font:700 18px 'Space Grotesk',sans-serif;margin-bottom:12px}
+.about-copy{font-size:13px;line-height:2;color:var(--muted)}
+.about-side{padding:19px;background:var(--panel2);border:1px solid var(--line);border-radius:15px}
+.about-side p{font-size:12px;color:var(--muted);line-height:1.9}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.skill{
+  font-size:10px;font-weight:700;color:var(--muted);
+  background:var(--panel2);border:1px solid var(--line);
+  border-radius:8px;padding:8px 11px;
 }
 
-@media (max-width: 900px) {
-  .projects-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+/* PROJECTS */
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.project-card{
+  border:1px solid var(--line);border-radius:18px;
+  background:var(--panel);overflow:hidden;
+  transition:.3s;transform-style:preserve-3d;
+}
+.project-card:hover{
+  transform:translateY(-8px) rotateX(2deg);
+  border-color:#9b70ff88;box-shadow:var(--shadow);
+}
+.project-art{
+  height:170px;display:grid;place-items:center;
+  position:relative;overflow:hidden;
+}
+.project-art:before{
+  content:"";position:absolute;width:180px;height:180px;
+  border:1px solid #ffffff2c;border-radius:50%;
+  box-shadow:0 0 0 25px #ffffff0c,0 0 0 50px #ffffff08;
+  transition:transform .5s;
+}
+.project-card:hover .project-art:before{transform:scale(1.3) rotate(35deg)}
+.project-art span{font-size:48px;z-index:1;filter:drop-shadow(0 15px 18px #0007);transition:.35s}
+.project-card:hover .project-art span{transform:translateY(-6px) scale(1.13)}
+.art1{background:linear-gradient(130deg,#183d58,#1b214a)}
+.art2{background:linear-gradient(130deg,#632a80,#1b2458)}
+.art3{background:linear-gradient(130deg,#0b716d,#152f4d)}
+.art4{background:linear-gradient(130deg,#55321e,#34204d)}
+.art5{background:linear-gradient(130deg,#1c3c65,#402255)}
+.art6{background:linear-gradient(130deg,#235340,#172a48)}
+.project-info{padding:19px}
+.project-info h3{font:700 17px 'Space Grotesk',sans-serif;margin-bottom:8px}
+.project-info p{font-size:12px;line-height:1.8;color:var(--muted);min-height:45px}
+.project-meta{display:flex;align-items:center;justify-content:space-between;margin-top:17px}
+.project-type{font-size:9px;color:var(--cyan);font-weight:800;letter-spacing:1px}
+.project-link{font-size:11px;color:var(--purple);font-weight:800}
+.project-link:hover{color:var(--cyan)}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.service{
+  padding:24px;border:1px solid var(--line);
+  background:var(--panel);border-radius:17px;
+  transition:.3s;position:relative;overflow:hidden;
+}
+.service:hover{transform:translateY(-6px);border-color:#9b70ff88}
+.service-icon{
+  width:47px;height:47px;border-radius:14px;
+  display:grid;place-items:center;background:#9b70ff20;
+  font-size:21px;margin-bottom:17px;
+}
+.service h3{font:700 17px 'Space Grotesk',sans-serif;margin-bottom:9px}
+.service p{font-size:12px;color:var(--muted);line-height:1.9}
+
+/* PLANS */
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{
+  position:relative;padding:27px 23px;
+  border:1px solid var(--line);border-radius:19px;
+  background:var(--panel);transition:.3s;
+}
+.plan:hover{transform:translateY(-7px);border-color:#9b70ff88;box-shadow:var(--shadow)}
+.plan.featured{
+  border-color:#9b70ff;
+  background:linear-gradient(155deg,#20183b,var(--panel) 70%);
+}
+.plan-tag{
+  display:inline-block;padding:6px 10px;border-radius:20px;
+  background:#9b70ff20;color:#c5aaff;
+  font-size:9px;font-weight:800;letter-spacing:1px;
+}
+.plan h3{font:700 21px 'Space Grotesk',sans-serif;margin:18px 0 8px}
+.plan-desc{font-size:12px;color:var(--muted);line-height:1.8;min-height:42px}
+.plan-price{font:700 34px 'Space Grotesk',sans-serif;margin:19px 0 5px}
+.plan-price small{font:500 11px 'DM Sans',sans-serif;color:var(--muted)}
+.plan-list{list-style:none;display:grid;gap:13px;margin:22px 0}
+.plan-list li{font-size:12px;color:var(--muted);display:flex;gap:9px;line-height:1.6}
+.plan-list li:before{content:"✓";color:var(--cyan);font-weight:800}
+.plan .btn{width:100%}
+.plan-note{font-size:11px;color:var(--muted);line-height:1.8;margin-top:23px}
+
+/* PROCESS */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.process{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.process small{font-size:10px;color:var(--cyan);font-weight:800}
+.process h3{font:700 16px 'Space Grotesk',sans-serif;margin:12px 0 8px}
+.process p{font-size:11px;color:var(--muted);line-height:1.8}
+
+/* COLLAB */
+.collab{
+  padding:43px;border-radius:23px;border:1px solid #9b70ff55;
+  background:
+    radial-gradient(circle at 90% 15%,#54e8ef22,transparent 32%),
+    linear-gradient(120deg,#21183d,#11182c);
+  display:flex;justify-content:space-between;align-items:center;gap:25px;
+}
+.collab h2{font:700 clamp(25px,4vw,39px) 'Space Grotesk',sans-serif;margin-bottom:12px}
+.collab p{max-width:610px;color:#c6c0df;font-size:13px;line-height:1.9}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+.contact-card{
+  padding:27px;border:1px solid var(--line);
+  background:var(--panel);border-radius:18px;
+}
+.contact-card h3{font:700 20px 'Space Grotesk',sans-serif;margin-bottom:10px}
+.contact-card>p{font-size:12px;color:var(--muted);line-height:1.8}
+.contact-links{display:grid;gap:10px;margin-top:20px}
+.contact-links a{
+  display:flex;justify-content:space-between;align-items:center;
+  background:var(--panel2);border:1px solid var(--line);
+  padding:14px;border-radius:11px;font-size:12px;font-weight:700;
+}
+.contact-links a span:last-child{color:var(--cyan)}
+.contact-form{display:grid;gap:11px;margin-top:17px}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:14px;border-radius:10px;
+  border:1px solid var(--line);background:var(--panel2);
+  color:var(--text);outline:none;font-size:12px;
+}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--purple)}
+.contact-form textarea{min-height:105px;resize:vertical}
+
+/* FOOTER */
+footer{padding:27px 0;margin-top:50px;border-top:1px solid var(--line)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+footer p{font-size:11px;color:var(--muted)}
+footer a:last-child{font-size:11px;color:var(--cyan)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-content{text-align:center}
+  .hero-desc{margin:auto}
+  .hero-buttons,.socials{justify-content:center}
+  .hero-visual{height:420px}
+  .projects-grid,.services-grid,.plans-grid{grid-template-columns:repeat(2,1fr)}
+  .profile-content{grid-template-columns:1fr}
+  .testimonial-grid{grid-template-columns:1fr 1fr}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+  .nav-inner{min-height:65px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;top:65px;left:0;width:100%;
+    background:var(--panel);border-bottom:1px solid var(--line);
+    padding:20px 5%;flex-direction:column;align-items:flex-start;gap:19px;
   }
+  .nav-links.open{display:flex}
+  .nav-actions>.btn{display:none}
+  .hero{padding:55px 0 35px;min-height:auto}
+  .hero h1{letter-spacing:-2.5px}
+  .hero-visual{height:340px}
+  .orbit{width:250px;height:250px}
+  .orbit.two{width:320px;height:320px}
+  .visual-chip.one{top:12px;right:0}
+  .visual-chip.two{bottom:20px;left:0}
+  .visual-chip.three{right:0}
+  .section{padding:55px 0}
+  .section-head{align-items:flex-start;flex-direction:column}
+  .projects-grid,.services-grid,.plans-grid,.contact-grid,.testimonial-grid{grid-template-columns:1fr}
+  .cursor-glow{display:none}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .profile-panel{padding:15px}
+  .profile-main{padding:0 10px;gap:12px}
+  .avatar{width:85px;height:85px;border-radius:19px}
+  .profile-heading h3{font-size:20px}
+  .profile-content{padding:23px 10px 8px}
+  .collab{padding:27px;align-items:flex-start;flex-direction:column}
+  .hero-bottom{justify-content:center}
+}
+@media(max-width:390px){
+  .process-grid{grid-template-columns:1fr}
+  .hero h1{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  #hero3d,.visual-chip,.orbit{animation:none!important}
 }
 
-@media (max-width: 600px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 20px;
-}
+/* FINAL PREMIUM POLISH */
+#scrollProgress{position:fixed;top:0;left:0;width:0;height:3px;z-index:9999;background:linear-gradient(90deg,var(--purple),var(--cyan));box-shadow:0 0 12px #54e8ef88}
+#backToTop{position:fixed;right:22px;bottom:22px;z-index:85;width:46px;height:46px;border:1px solid #9b70ff66;border-radius:15px;background:var(--panel);color:var(--text);font-size:20px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+#backToTop.show{opacity:1;visibility:visible;transform:none}
+/* Actual custom cursor: dot + smooth trailing ring, desktop only */
+.cursor-dot,.cursor-ring{position:fixed;left:0;top:0;z-index:10001;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%)}
+.cursor-dot{width:6px;height:6px;background:#54e8ef;box-shadow:0 0 12px #54e8ef}
+.cursor-ring{width:30px;height:30px;border:1px solid #b18aff;transition:width .2s,height .2s,border-color .2s,background .2s}
+body.custom-cursor,body.custom-cursor a,body.custom-cursor button{cursor:none!important}
+body.custom-cursor .cursor-dot,body.custom-cursor .cursor-ring{opacity:1}
+body.custom-cursor .cursor-ring.is-hover{width:48px;height:48px;border-color:#54e8ef;background:#54e8ef12}
+.availability-pill{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:8px 12px;border:1px solid #51e7a055;border-radius:30px;background:#51e7a010;color:#75edb1;font-size:10px;font-weight:800;letter-spacing:.7px}
+.availability-pill i{width:7px;height:7px;border-radius:50%;background:#51e7a0;box-shadow:0 0 10px #51e7a0;animation:availPulse 1.7s infinite}
+@keyframes availPulse{50%{opacity:.4}}
+.faq-list{display:grid;gap:10px}.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:18px;border:0;background:transparent;color:var(--text);text-align:left;font-size:13px;font-weight:800}
+.faq-question span:last-child{color:var(--cyan);font-size:20px;transition:.2s}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.faq-answer>div{overflow:hidden}.faq-answer p{padding:0 18px 17px;color:var(--muted);font-size:12px;line-height:1.9}.faq-item.open .faq-answer{grid-template-rows:1fr}.faq-item.open .faq-question span:last-child{transform:rotate(45deg)}
+.project-modal-backdrop{position:fixed;inset:0;z-index:1200;background:#050510d9;backdrop-filter:blur(9px);display:none;align-items:center;justify-content:center;padding:18px}.project-modal-backdrop.open{display:flex}
+.project-modal-box{width:min(540px,100%);padding:27px;border:1px solid var(--line);border-radius:20px;background:var(--panel);box-shadow:0 30px 90px #0009;position:relative}.project-modal-box h3{font:700 24px 'Space Grotesk',sans-serif;margin:10px 35px 12px 0}.project-modal-box p{font-size:13px;color:var(--muted);line-height:1.9}.modal-x{position:absolute;right:14px;top:13px;width:36px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);font-size:20px}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-dot,.cursor-ring{display:none!important}body.custom-cursor,body.custom-cursor a,body.custom-cursor button{cursor:auto!important}}
+@media(max-width:650px){#backToTop{right:14px;bottom:14px}}
 
-.project-card {
-  min-width: 0;
-  height: 100%;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-}
-
-.project-card .project-links {
-  margin-top: auto;
-}
-
-@media (max-width: 900px) {
-  .projects-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
-  </style>
+</style>
 </head>
 
 <body>
-  <header class="header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">BuildWith<span>Aaditya</span>.</a>
+<div class="ambient"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
 
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <div class="nav-actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">☀</button>
-        <button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero container" id="home">
-      <div>
-        <div class="status">
-          <span class="status-dot"></span>
-          Learning, building and improving
-        </div>
-
-        <span class="eyebrow">Web Development · Digital Projects</span>
-
-        <h1>Ideas into <span class="gradient">digital reality.</span></h1>
-
-        <p class="hero-copy">
-          Hi, I'm Aaditya. I'm a student and aspiring digital creator who uses
-          AI-assisted tools to build useful websites, explore new ideas and
-          improve through practical projects.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
-          <a href="#contact" class="btn btn-secondary">Discuss a Project</a>
-        </div>
-
-        <div class="social-links">
-          <a id="whatsappLink" href="#contact">WhatsApp ↗</a>
-        </div>
-      </div>
-
-      <div class="hero-art" aria-label="BuildWithAaditya initials illustration">
-        <div class="float-card float-a">✦ Web Development<small>Ideas become projects</small></div>
-        <img
-  src="profile.jpg"
-  alt="Aaditya - Web Developer"
-  class="profile-photo"
->
-        <div class="float-card float-c">HTML · CSS · JS</div>
-        <div class="float-card float-b">⌘ Keep Building<small>Learn by doing</small></div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section section-alt" id="about">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">About me</span>
-          <h2>A little about my <span class="gradient">journey.</span></h2>
-          <p>I'm building my skills one project at a time.</p>
-        </div>
-
-        <div class="about-grid">
-          <article class="panel">
-            <h3>My Story</h3>
-            <p>
-              I'm Aaditya, a student and aspiring digital creator. I use
-              AI-assisted tools to turn ideas into practical, responsive
-              websites and digital projects.
-            </p>
-            <p>
-              I'm learning through hands-on projects, testing website features
-              and improving my design and problem-solving skills. This portfolio
-              showcases my journey, projects and services.
-            </p>
-          </article>
-
-          <article class="panel">
-            <h3>What I'm learning</h3>
-            <p>
-              My focus is on responsive interfaces, HTML, CSS, JavaScript,
-              publishing static websites and making projects easier to use.
-              I'll update this section as I learn and build more.
-            </p>
-            <div class="tags">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Responsive Design</span>
-              <span class="tag">GitHub Pages</span>
-              <span class="tag">SEO Basics</span>
-              <span class="tag">AI-assisted building</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Selected work</span>
-          <h2>Projects I'm <span class="gradient">building.</span></h2>
-          <p>Explore my digital ideas and website projects.</p>
-        </div>
-
-        <div class="filters" aria-label="Filter projects">
-          <button class="filter-btn active" data-filter="all">All Projects</button>
-          <button class="filter-btn" data-filter="web">Websites</button>
-          <button class="filter-btn" data-filter="tool">Tools</button>
-          <button class="filter-btn" data-filter="education">Education</button>
-          <button class="filter-btn" data-filter="business">Business</button>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card" data-category="tool">
-            <div class="project-icon">🧰</div>
-            <div class="project-status">Digital Tools</div>
-            <h3>UtilityBox India</h3>
-            <p>A collection of useful online tools designed to make everyday digital tasks easier.</p>
-            <div class="tags">
-              <span class="tag">Tools</span>
-              <span class="tag">Web</span>
-            </div>
-            <div class="project-links">
-              <a class="text-link project-url" href="https://aadityadesign-in.github.io/UtilityBox-India/" data-project="UtilityBox India">View Project ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="web">
-            <div class="project-icon">🎉</div>
-            <div class="project-status">Festival Website</div>
-            <h3>UtsavSandesh</h3>
-            <p>A festival wishes and quotes website designed to make sharing greetings simple.</p>
-            <div class="tags">
-              <span class="tag">Content</span>
-              <span class="tag">SEO</span>
-            </div>
-            <div class="project-links">
-              <a class="text-link project-url" href="https://aadityadesign-in.github.io/UtsavSandesh" target="_blank" data-project="UtsavSandesh">View Project ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="tool">
-            <div class="project-icon">🤖</div>
-            <div class="project-status">AI Directory</div>
-            <h3>AI Tools Hub</h3>
-            <p>A planned directory to organise AI tools by category, features and use case.</p>
-            <div class="tags">
-              <span class="tag">AI</span>
-              <span class="tag">Directory</span>
-            </div>
-            <div class="project-links">
-              <a class="text-link project-url" href="https://aadityadesign-in.github.io/AI-Tools-Hub/" target="_blank" data-project="AI Tools Hub">View Project ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="education">
-            <div class="project-icon">📚</div>
-            <div class="project-status">Education</div>
-            <h3>Coaching Websites</h3>
-            <p>Website projects for coaching institutes, courses, notices and admission enquiries.</p>
-            <div class="tags">
-              <span class="tag">Education</span>
-              <span class="tag">Responsive</span>
-            </div>
-            <div class="project-links">
-              <a class="text-link project-url" href=" https://aadityadesign-in.github.io/mentorclasses/" target="_blank" data-project="Coaching Websites">View Project ↗</a>
-              <a class="text-link project-url" href="https://aadityadesign-in.github.io/NoDoubts-English-Classes/" target="_blank" data-project="Coaching Websites">View Project ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="education">
-            <div class="project-icon">🎓</div>
-            <div class="project-status">Learning Project</div>
-            <h3>Smart Study Bot</h3>
-            <p>A study-bot concept for quizzes, simple explanations and learning support.</p>
-            <div class="tags">
-              <span class="tag">Study</span>
-              <span class="tag">Bot</span>
-            </div>
-            <div class="project-links">
-              <a class="text-link project-url" href="#" target="_blank" data-project="Smart Study Bot">View Project ↗</a>
-            </div>
-          </article>
-
-          <!-- Coffee Shop Website -->
-<article class="project-card" data-category="business">
-  <div class="project-icon">☕</div>
-  <div class="project-status">Demo Project</div>
-  <h3>Coffee Shop Website</h3>
-  <p>A modern coffee shop website featuring a menu, popular drinks, opening hours, location and WhatsApp ordering.</p>
-  <div class="tags">
-    <span class="tag">Coffee Shop</span>
-    <span class="tag">Menu</span>
-    <span class="tag">Responsive</span>
-  </div>
-  <div class="project-links">
-    <a class="text-link project-url" href=" https://aadityadesign-in.github.io/Coffee/" target="_blank" rel="noopener noreferrer" data-project="Coffee Shop Website">View Project ↗</a>
-  </div>
-</article>
-
-<!-- Gym Website -->
-<article class="project-card" data-category="business">
-  <div class="project-icon">💪</div>
-  <div class="project-status">Demo Project</div>
-  <h3>Gym & Fitness Website</h3>
-  <p>A fitness website with membership plans, trainer profiles, workout programs, gym timings and enquiry options.</p>
-  <div class="tags">
-    <span class="tag">Fitness</span>
-    <span class="tag">Membership</span>
-    <span class="tag">Enquiry</span>
-  </div>
-  <div class="project-links">
-    <a class="text-link project-url" href=" https://aadityadesign-in.github.io/IRON-PLUSE/" target="_blank" rel="noopener noreferrer" data-project="Gym & Fitness Website">View Project ↗</a>
-  </div>
-</article>
-
-<!-- Restaurant Website -->
-<article class="project-card" data-category="business">
-  <div class="project-icon">🍽️</div>
-  <div class="project-status">Demo Project</div>
-  <h3>Restaurant Website</h3>
-  <p>A stylish restaurant website with food menus, special dishes, opening hours, location and table-booking enquiries.</p>
-  <div class="tags">
-    <span class="tag">Restaurant</span>
-    <span class="tag">Food Menu</span>
-    <span class="tag">Booking</span>
-  </div>
-  <div class="project-links">
-    <a class="text-link project-url" href=" https://aadityadesign-in.github.io/masterart/" target="_blank" rel="noopener noreferrer" data-project="Restaurant Website">View Project ↗</a>
-    <a class="text-link project-url" href=" https://aadityadesign-in.github.io/TRIBE-KITCHEN/" target="_blank" rel="noopener noreferrer" data-project="Restaurant Website">View Project ↗</a>
-  </div>
- 
-</article>
-
-<!-- Salon Website -->
-<article class="project-card" data-category="business">
-  <div class="project-icon">✂️</div>
-  <div class="project-status">Demo Project</div>
-  <h3>Salon & Beauty Website</h3>
-  <p>A professional salon website showcasing services, pricing, hairstyle galleries, business hours and appointment enquiries.</p>
-  <div class="tags">
-    <span class="tag">Salon</span>
-    <span class="tag">Beauty</span>
-    <span class="tag">Appointments</span>
-  </div>
-  <div class="project-links">
-    <a class="text-link project-url" href="https://aadityadesign-in.github.io/Salon/" target="_blank" rel="noopener noreferrer" data-project="Salon & Beauty Website">View Project ↗</a>
-  </div>
-</article>
-
-<!-- Doctor / Clinic Website -->
-<article class="project-card" data-category="business">
-  <div class="project-icon">🩺</div>
-  <div class="project-status">Demo Project</div>
-  <h3>Doctor & Clinic Website</h3>
-  <p>A clean clinic website with doctor profiles, available services, clinic timings, location and appointment enquiries.</p>
-  <div class="tags">
-    <span class="tag">Healthcare</span>
-    <span class="tag">Clinic</span>
-    <span class="tag">Appointments</span>
-  </div>
-  <div class="project-links">
-    <a class="text-link project-url" href="https://aadityadesign-in.github.io/Gandhi-Physiotherapy-Center/" target="_blank" rel="noopener noreferrer" data-project="Doctor & Clinic Website">View Project ↗</a>
-    <a class="text-link project-url" href="https://aadityadesign-in.github.io/Mother-s-Care-Poly-Clinic/" target="_blank" rel="noopener noreferrer" data-project="Doctor & Clinic Website">View Project ↗</a>
-  </div>
-</article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section section-alt" id="services">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">What I can help with</span>
-          <h2>Website <span class="gradient">services.</span></h2>
-          <p>Discuss your requirements first so the scope and cost can be agreed clearly.</p>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">🌐</div>
-            <h3>Business Websites</h3>
-            <p>A responsive online presence for a small business or local service.</p>
-            <ul>
-              <li>Business information</li>
-              <li>Services and contact details</li>
-              <li>Mobile-friendly layout</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">📚</div>
-            <h3>Coaching Websites</h3>
-            <p>Websites for coaching centres and educational institutes.</p>
-            <ul>
-              <li>Courses and batch details</li>
-              <li>Notices and announcements</li>
-              <li>Admission enquiry options</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">🛠️</div>
-            <h3>Landing Pages & Updates</h3>
-            <p>Focused pages and improvements for existing websites.</p>
-            <ul>
-              <li>Landing page design</li>
-              <li>Responsive layout fixes</li>
-              <li>Basic on-page SEO setup</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="price-note">
-          <strong>Project pricing</strong>
-          <p>
-            Share your requirements to receive a suitable quote. Domain, hosting,
-            paid tools, advanced integrations and ongoing maintenance may cost extra.
-            Deliverables and timeline will be agreed before work begins.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Simple process</span>
-          <h2>From idea to <span class="gradient">website.</span></h2>
-          <p>A straightforward process to understand your needs and agree on the work.</p>
-        </div>
-
-        <div class="process-grid">
-          <article class="process-card">
-            <span class="step-number">STEP 01</span>
-            <h3>Discuss</h3>
-            <p>Tell me about your business, goals and required features.</p>
-          </article>
-          <article class="process-card">
-            <span class="step-number">STEP 02</span>
-            <h3>Plan</h3>
-            <p>Agree on the design, features, budget and delivery timeline.</p>
-          </article>
-          <article class="process-card">
-            <span class="step-number">STEP 03</span>
-            <h3>Build</h3>
-            <p>Build the agreed website and review it together.</p>
-          </article>
-          <article class="process-card">
-            <span class="step-number">STEP 04</span>
-            <h3>Publish</h3>
-            <p>Test the website and arrange deployment using the agreed hosting.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section section-alt" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Contact me</span>
-          <h2>Have a website <span class="gradient">idea?</span></h2>
-          <p>Send the project details and let's discuss what you need.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="panel">
-            <h3>Let's connect</h3>
-            <p>
-              Whether you need a business website, a coaching website or a simple
-              landing page, start by sharing your idea and requirements.
-            </p>
-
-            <div class="contact-list">
-              <div class="contact-item">
-                <strong>WhatsApp</strong>
-                <span>Quick project discussion</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="panel">
-            <form class="contact-form" id="contactForm">
-              <label for="name">Your name
-                <input id="name" name="name" type="text" maxlength="80" placeholder="Enter your name" required>
-              </label>
-
-              <label for="service">What do you need?
-                <select id="service" name="service" required>
-                  <option value="">Choose a service</option>
-                  <option>Business Website</option>
-                  <option>Coaching Website</option>
-                  <option>Landing Page</option>
-                  <option>Website Update</option>
-                  <option>Other Project</option>
-                </select>
-              </label>
-
-              <label for="message">Project details
-                <textarea id="message" name="message" maxlength="2000" placeholder="Describe your website idea, required pages and features..." required></textarea>
-              </label>
-
-              <button class="btn btn-primary" type="submit">Send Enquiry ↗</button>
-
-              <p class="form-note">
-                This form opens WhatsApp with a prepared message. You can review it
-                before sending. It does not store your information on this website.
-              </p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CALL TO ACTION -->
-    <section class="section">
-      <div class="container">
-        <div class="cta">
-          <span class="eyebrow">Let's build something useful</span>
-          <h2>Your idea could be <span class="gradient">the next project.</span></h2>
-          <p>Share your requirements, and we can discuss the next steps for your website.</p>
-          <div class="cta-buttons">
-            <a href="#contact" class="btn btn-primary">Discuss Your Project ↗</a>
-            <a href="#projects" class="btn btn-secondary">View Projects</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <span>© <span id="year"></span> BuildWithAaditya. Built with care.</span>
-      <a href="#home">Back to top ↑</a>
+<nav>
+  <div class="container nav-inner">
+    <a href="#home" class="logo">BuildWith<span>Aaditya.</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#plans">Plans</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#contact">Contact</a>
     </div>
-  </footer>
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☀</button>
+      <a class="btn btn-primary" href="#contact">Let's Talk ↗</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    </div>
+  </div>
+</nav>
 
-  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="eyebrow"><span class="live-dot"></span> DEVELOPER & DIGITAL CREATOR</div>
+      <div class="availability-pill"><i></i> PROJECT ENQUIRIES OPEN</div>
+      <h1>Turning Ideas<br>Into <span class="gradient">Digital</span><br>Experiences.</h1>
+      <p class="hero-desc">
+        Hello! I'm Aaditya — a frontend developer and digital creator.
+        I build modern websites, useful digital tools and creative online experiences
+        that help ideas move forward.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#projects">Explore My Work ↗</a>
+        <a class="btn btn-outline" href="#contact">Work With Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener">GH</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">IN</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">IG</a>
+      </div>
+      <div class="hero-bottom">
+        <span><strong>HTML</strong> · CSS · JavaScript</span>
+        <span><strong>Creative</strong> Web Experiences</span>
+      </div>
+    </div>
 
-  <script>
-    /*
-      IMPORTANT:
-      Replace 91XXXXXXXXXX with your real WhatsApp number.
-      Example format: 919876543210
-      Do not add +, spaces or dashes.
-    */
-    const SITE_CONFIG = {
-      whatsapp: "919135766040"
-    };
+    <div class="hero-visual">
+      <canvas id="hero3d" aria-label="Interactive rotating 3D globe"></canvas>
+      <div id="globeInfo" role="status"><strong>Explore the globe</strong><small>Tap a glowing point</small></div>
+      <div class="globe-hint">✦ DRAG / MOVE · TAP GLOWING POINTS</div>
+      <div id="globeStatus" style="position:absolute;left:50%;bottom:8px;transform:translateX(-50%);z-index:3;color:var(--cyan);font-size:9px;font-weight:800;letter-spacing:1.5px;white-space:nowrap;pointer-events:none">LOADING 3D GLOBE…</div>
+      <div class="visual-overlay">
+        <div class="orbit"></div>
+        <div class="orbit two"></div>
+        <div class="visual-chip one">✦ <span>Creative Developer</span></div>
+        <div class="visual-chip two">⌘ HTML · CSS · JS</div>
+        <div class="visual-chip three">◈ <span>3D Web</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    const whatsappLink = document.getElementById("whatsappLink");
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">CREATOR PROFILE</div>
+        <h2>More Than Just <span class="gradient">A Portfolio.</span></h2>
+        <p>A little introduction, my skills and what I love building.</p>
+      </div>
+    </div>
+    <div class="glass profile-panel">
+      <div class="profile-banner"></div>
+      <div class="profile-main">
+        <img src="profile.jpg" class="avatar" alt="Aaditya profile photo">
+        <div class="profile-heading">
+          <h3>Aaditya <span class="gradient">✦</span></h3>
+          <p>Frontend Developer · Website Designer · Digital Creator</p>
+        </div>
+      </div>
+      <div class="profile-content">
+        <div>
+          <h3>Hey, I'm Aaditya 👋</h3>
+          <p class="about-copy">
+            I enjoy turning ideas into websites and digital products.
+            My focus is on clean design, responsive layouts and useful user experiences.
+            I also explore digital learning, online tools and creative web projects.
+            <br><br>
+            My goal is to keep learning, keep building and collaborate on meaningful projects.
+          </p>
+          <div class="skills">
+            <span class="skill">HTML5</span><span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span><span class="skill">Responsive Design</span>
+            <span class="skill">GitHub Pages</span><span class="skill">Supabase</span>
+            <span class="skill">PWA</span><span class="skill">UI Design</span>
+          </div>
+        </div>
+        <div class="about-side">
+          <h3>What I Do</h3>
+          <p>Website development, landing pages, frontend interfaces, digital project concepts and creative collaborations.</p>
+          <br>
+          <h3>My Approach</h3>
+          <p>Understand the goal, plan the layout, build the interface and improve the experience across devices.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    if (/^91\d{10}$/.test(SITE_CONFIG.whatsapp)) {
-      whatsappLink.href = "https://wa.me/" + SITE_CONFIG.whatsapp;
-      whatsappLink.target = "_blank";
-      whatsappLink.rel = "noopener noreferrer";
-    } else {
-      whatsappLink.addEventListener("click", function (event) {
-        event.preventDefault();
-        alert("Please add your real WhatsApp number in SITE_CONFIG at the bottom of index.html.");
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">SELECTED WORK</div>
+        <h2>Things I've <span class="gradient">Been Building.</span></h2>
+        <p>A selection of website and digital project concepts.</p>
+      </div>
+      <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <div class="project-toolbar" aria-label="Filter projects">
+      <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+      <button class="filter-btn" type="button" data-filter="website">Websites</button>
+      <button class="filter-btn" type="button" data-filter="tools">Tools & Platforms</button>
+      <button class="filter-btn" type="button" data-filter="creative">3D & Creative</button>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card" data-category="tools" tabindex="0" role="button" aria-label="UtilityBox India project details">
+        <div class="project-art art1"><span>📚</span></div>
+        <div class="project-info">
+          <h3>UtilityBox India</h3>
+          <p>A multi-purpose platform concept with useful online tools and services.</p>
+          <div class="project-meta"><span class="project-type">WEB PLATFORM</span><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">View Project ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-category="website" tabindex="0" role="button" aria-label="UtsavSandesh project details">
+        <div class="project-art art2"><span>🎉</span></div>
+        <div class="project-info">
+          <h3>UtsavSandesh</h3>
+          <p>A festival-focused website concept for greetings and seasonal content.</p>
+          <div class="project-meta"><span class="project-type">WEB EXPERIENCE</span><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">View Project ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-category="tools" tabindex="0" role="button" aria-label="Smart Study Bot project details">
+        <div class="project-art art3"><span>🎓</span></div>
+        <div class="project-info">
+          <h3>Smart Study Bot</h3>
+          <p>An educational assistant concept for learning, quizzes and doubt support.</p>
+          <div class="project-meta"><span class="project-type">EDTECH</span><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">View Project ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-category="creative" tabindex="0" role="button" aria-label="NEON RUSH 3D project details">
+        <div class="project-art art4"><span>🚀</span></div>
+        <div class="project-info">
+          <h3>NEON RUSH 3D</h3>
+          <p>A browser-based 3D game project with a futuristic visual direction.</p>
+          <div class="project-meta"><span class="project-type">3D GAME</span><a class="project-link" href="https://aadityadesign-in.github.io/neon-rush-3d/" target="_blank" rel="noopener">View Project ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-category="website" tabindex="0" role="button" aria-label="Coaching Websites project details">
+        <div class="project-art art5"><span>💻</span></div>
+        <div class="project-info">
+          <h3>Coaching Websites</h3>
+          <p>Website concepts for educational institutes and coaching businesses.</p>
+          <div class="project-meta"><span class="project-type">WEB DESIGN</span><a class="project-link" href="#contact">Enquire ↗</a></div>
+        </div>
+      </article>
+      <article class="project-card" data-category="creative" tabindex="0" role="button" aria-label="AI Tools Hub project details">
+        <div class="project-art art6"><span>🌐</span></div>
+        <div class="project-info">
+          <h3>AI Tools Hub</h3>
+          <p>A concept for discovering and organizing useful AI-powered tools.</p>
+          <div class="project-meta"><span class="project-type">WEB CONCEPT</span><a class="project-link" href="#contact">Enquire ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">WHAT I CAN HELP WITH</div>
+        <h2>My <span class="gradient">Services.</span></h2>
+        <p>Digital solutions for individuals, creators and businesses.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service"><div class="service-icon">🌐</div><h3>Website Development</h3><p>Responsive websites for businesses, personal brands, institutes and projects.</p></div>
+      <div class="service"><div class="service-icon">🎨</div><h3>Landing Page Design</h3><p>Modern landing pages designed to present your service, product or idea clearly.</p></div>
+      <div class="service"><div class="service-icon">📱</div><h3>Mobile-Friendly Design</h3><p>Clean and responsive layouts that adapt to phones, tablets and desktops.</p></div>
+      <div class="service"><div class="service-icon">⚡</div><h3>Website Improvements</h3><p>Frontend updates, layout improvements and visual refinements for existing sites.</p></div>
+      <div class="service"><div class="service-icon">🧩</div><h3>Digital Project UI</h3><p>Frontend interfaces for tools, dashboards and web-based project ideas.</p></div>
+      <div class="service"><div class="service-icon">🤝</div><h3>Creative Collaboration</h3><p>Open to working with agencies, developers and people with useful ideas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="section" id="plans">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">WEBSITE DEVELOPMENT PLANS</div>
+        <h2>Choose Your <span class="gradient">Website Plan.</span></h2>
+        <p>Clear starting prices for different website requirements.</p>
+      </div>
+    </div>
+
+    <div class="plans-grid">
+      <article class="plan">
+        <span class="plan-tag">STARTER</span>
+        <h3>Starter Website</h3>
+        <p class="plan-desc">A clean online presence for a personal brand or small business.</p>
+        <div class="plan-price">₹1,499 <small>/ starting</small></div>
+        <ul class="plan-list">
+          <li>Single-page website</li>
+          <li>Mobile responsive layout</li>
+          <li>Basic sections and design</li>
+          <li>WhatsApp contact button</li>
+          <li>Basic enquiry details</li>
+        </ul>
+        <a class="btn btn-outline plan-contact" data-plan="Starter Website - ₹1,499" href="#contact">Get Started ↗</a>
+      </article>
+
+      <article class="plan featured">
+        <span class="plan-tag">POPULAR CHOICE</span>
+        <h3>Business Website</h3>
+        <p class="plan-desc">A professional website to present your business and services.</p>
+        <div class="plan-price">₹3,999 <small>/ starting</small></div>
+        <ul class="plan-list">
+          <li>Multiple website sections</li>
+          <li>Responsive design</li>
+          <li>Services and about section</li>
+          <li>Contact and enquiry integration</li>
+          <li>Basic on-page SEO setup</li>
+        </ul>
+        <a class="btn btn-primary plan-contact" data-plan="Business Website - ₹3,999" href="#contact">Choose Business ↗</a>
+      </article>
+
+      <article class="plan">
+        <span class="plan-tag">ADVANCED</span>
+        <h3>Premium Website</h3>
+        <p class="plan-desc">A more customized website for growing brands and projects.</p>
+        <div class="plan-price">₹7,999 <small>/ starting</small></div>
+        <ul class="plan-list">
+          <li>Multi-page website</li>
+          <li>Advanced UI and animations</li>
+          <li>Custom sections and layouts</li>
+          <li>Enquiry flow integration</li>
+          <li>Basic SEO setup</li>
+        </ul>
+        <a class="btn btn-outline plan-contact" data-plan="Premium Website - ₹7,999" href="#contact">Choose Premium ↗</a>
+      </article>
+    </div>
+    <p class="plan-note">
+      *All prices are starting prices. Final quotation depends on pages, design complexity,
+      content, integrations and project requirements. Domain, hosting and third-party
+      service charges are separate unless specifically included in the quotation.
+      Custom projects can be discussed separately.
+    </p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">SIMPLE WORKFLOW</div>
+        <h2>From Idea to <span class="gradient">Website.</span></h2>
+      </div>
+    </div>
+    <div class="process-grid">
+      <div class="process"><small>01 / DISCOVER</small><h3>Understand</h3><p>Discuss the idea, audience and project requirements.</p></div>
+      <div class="process"><small>02 / PLAN</small><h3>Design</h3><p>Plan the sections, layout and visual direction.</p></div>
+      <div class="process"><small>03 / BUILD</small><h3>Develop</h3><p>Build the website and make it responsive.</p></div>
+      <div class="process"><small>04 / REVIEW</small><h3>Improve</h3><p>Review the result and make agreed refinements.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT FEEDBACK -->
+<section class="section" id="feedback">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">TRUST & EXPERIENCE</div>
+        <h2>Client <span class="gradient">Feedback.</span></h2>
+        <p>Real feedback matters. This section is ready for verified client reviews.</p>
+      </div>
+    </div>
+    <div class="testimonial-grid">
+      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Your project feedback will appear here after a completed client project.”</p></div><div class="feedback-author">Client review slot 01<small>Replace with real client name and project</small></div></article>
+      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Add a genuine review describing the client's experience, communication and final delivery.”</p></div><div class="feedback-author">Client review slot 02<small>Replace with verified feedback</small></div></article>
+      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Only publish feedback with the client's permission. No sample review is presented as a real testimonial.”</p></div><div class="feedback-author">Client review slot 03<small>Ready for your next project</small></div></article>
+    </div>
+    <p class="feedback-note">Note: These are editable placeholders, not actual customer testimonials. Replace them with genuine client feedback before publishing.</p>
+  </div>
+</section>
+
+<!-- COLLABORATION -->
+<section class="section">
+  <div class="container reveal">
+    <div class="collab">
+      <div>
+        <div class="mini-label">LET'S BUILD SOMETHING</div>
+        <h2>Have an idea? <span class="gradient">Let's create it.</span></h2>
+        <p>I'm open to suitable website projects, creative collaborations and opportunities to work with agencies and other digital creators.</p>
+      </div>
+      <a class="btn btn-primary" href="#contact">Start a Conversation ↗</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="section" id="faq"><div class="container reveal">
+ <div class="section-head"><div><div class="mini-label">QUICK ANSWERS</div><h2>Frequently Asked <span class="gradient">Questions.</span></h2><p>Important details before starting a website project.</p></div></div>
+ <div class="faq-list">
+  <div class="faq-item"><button class="faq-question" type="button"><span>Are the plan prices final?</span><span>+</span></button><div class="faq-answer"><div><p>The listed prices are starting prices. The final quote depends on pages, design complexity, content and required integrations. Scope and pricing should be confirmed before work begins.</p></div></div></div>
+  <div class="faq-item"><button class="faq-question" type="button"><span>Are domain and hosting included?</span><span>+</span></button><div class="faq-answer"><div><p>Not automatically. Domain, hosting and third-party service charges are separate unless they are clearly included in the written quotation.</p></div></div></div>
+  <div class="faq-item"><button class="faq-question" type="button"><span>Will the website work on mobile?</span><span>+</span></button><div class="faq-answer"><div><p>Responsive design is included in the stated plans. The final pages should be reviewed on mobile, tablet and desktop before handover.</p></div></div></div>
+  <div class="faq-item"><button class="faq-question" type="button"><span>Can I request custom features?</span><span>+</span></button><div class="faq-answer"><div><p>Yes. Share your requirements first. Custom dashboards, payment systems, backend features and external integrations may need a separate scope and quote.</p></div></div></div>
+  <div class="faq-item"><button class="faq-question" type="button"><span>How can I start a project?</span><span>+</span></button><div class="faq-answer"><div><p>Use the enquiry form to share your project type, required pages, features and any reference website. Requirements can then be discussed before confirming the project.</p></div></div></div>
+ </div></div></section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container reveal">
+    <div class="section-head">
+      <div>
+        <div class="mini-label">GET IN TOUCH</div>
+        <h2>Let's Talk About <span class="gradient">Your Idea.</span></h2>
+        <p>Share a little about your project or collaboration.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Connect With Me</h3>
+        <p>For website enquiries, project discussions and collaborations, send a message.</p>
+        <div class="contact-links">
+          <a href="https://wa.me/919135766040" target="_blank" rel="noopener"><span>WhatsApp</span><span>Message ↗</span></a>
+          <a href="https://github.com/" target="_blank" rel="noopener"><span>GitHub</span><span>Explore ↗</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><span>LinkedIn</span><span>Connect ↗</span></a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <h3>Send an Enquiry</h3>
+        <p>Fill in the details. Your message will open in WhatsApp.</p>
+        <form class="contact-form" id="contactForm">
+          <input id="visitorName" type="text" placeholder="Your Name" required>
+          <input id="visitorEmail" type="email" placeholder="Your Email" required>
+          <select id="visitorSubject" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Starter Website</option><option>Business Website</option><option>Premium Website</option>
+            <option>Landing Page</option><option>Website Redesign / Fix</option><option>Web App / Dashboard</option><option>Creative Collaboration</option><option>Other Enquiry</option>
+          </select>
+          <select id="visitorBudget" required>
+            <option value="" disabled selected>Select approximate budget</option>
+            <option>Below ₹2,000</option><option>₹2,000 – ₹5,000</option><option>₹5,000 – ₹10,000</option><option>₹10,000+</option><option>Need guidance</option>
+          </select>
+          <textarea id="visitorMessage" placeholder="Tell me about your idea, pages or features..." required></textarea>
+          <button class="btn btn-primary" type="submit">Get My Project Quote on WhatsApp ↗</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<div class="project-modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle"><div class="project-modal-box"><button class="modal-x" id="projectModalClose" type="button" aria-label="Close">×</button><div class="mini-label">PROJECT OVERVIEW</div><h3 id="projectModalTitle">Project</h3><p id="projectModalText"></p></div></div>
+<div id="scrollProgress" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div><button id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#home" class="logo">BuildWith<span>Aaditya.</span></a>
+    <p>© <span id="year"></span> BuildWithAaditya. Built with creativity.</p>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/919135766040?text=Hello%20Aaditya%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<script>
+// ------------------------------------
+// BASIC WEBSITE INTERACTIONS
+// ------------------------------------
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+  menuBtn.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+  });
+});
+
+document.getElementById("themeBtn").addEventListener("click", () => {
+  document.body.classList.toggle("light");
+  document.getElementById("themeBtn").textContent =
+    document.body.classList.contains("light") ? "☾" : "☀";
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Soft cursor-follow glow (desktop only; no custom cursor replacement).
+const cursorGlow = document.getElementById("cursorGlow");
+if (cursorGlow && window.matchMedia("(hover:hover) and (pointer:fine)").matches) {
+  window.addEventListener("pointermove", e => {
+    cursorGlow.style.left = e.clientX + "px";
+    cursorGlow.style.top = e.clientY + "px";
+  }, {passive:true});
+}
+
+// Project category filters.
+document.querySelectorAll(".filter-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(item => item.classList.toggle("active", item === button));
+    const filter = button.dataset.filter;
+    document.querySelectorAll(".project-card").forEach(card => {
+      card.classList.toggle("is-hidden", filter !== "all" && card.dataset.category !== filter);
+    });
+  });
+});
+
+// True custom mouse cursor (dot + trailing ring) for desktop mouse users.
+(function(){
+ const fine=matchMedia('(hover:hover) and (pointer:fine) and (min-width:900px)').matches;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(!fine||reduced)return;
+ const dot=document.querySelector('.cursor-dot'),ring=document.querySelector('.cursor-ring');
+ if(!dot||!ring)return;document.body.classList.add('custom-cursor');
+ let x=innerWidth/2,y=innerHeight/2,rx=x,ry=y;
+ addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;dot.style.left=x+'px';dot.style.top=y+'px'},{passive:true});
+ function move(){rx+=(x-rx)*.2;ry+=(y-ry)*.2;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(move)}move();
+ document.querySelectorAll('a,button,input,textarea,.project-card').forEach(el=>{el.addEventListener('pointerenter',()=>ring.classList.add('is-hover'));el.addEventListener('pointerleave',()=>ring.classList.remove('is-hover'))});
+})();
+
+// Project detail modal (instead of browser alert); external links remain clickable.
+const projectModal=document.getElementById('projectModal');
+function closeProjectModal(){if(projectModal){projectModal.classList.remove('open');document.body.style.overflow=''}}
+document.querySelectorAll('.project-card').forEach(card=>{
+ const openDetails=()=>{if(!projectModal)return;const title=card.querySelector('h3')?.textContent||'Project';const desc=card.querySelector('.project-info p')?.textContent||'';document.getElementById('projectModalTitle').textContent=title;document.getElementById('projectModalText').textContent=desc+' Project scope and public preview details can be shared on request.';projectModal.classList.add('open');document.body.style.overflow='hidden'};
+ card.addEventListener('click',e=>{if(!e.target.closest('a'))openDetails()});
+ card.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!e.target.closest('a')){e.preventDefault();openDetails()}});
+});
+const modalClose=document.getElementById('projectModalClose');if(modalClose)modalClose.addEventListener('click',closeProjectModal);
+if(projectModal){projectModal.addEventListener('click',e=>{if(e.target===projectModal)closeProjectModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProjectModal()})}
+
+// FAQ accordion
+ document.querySelectorAll('.faq-question').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq-item');const was=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(x=>x.classList.remove('open'));if(!was)item.classList.add('open')}));
+
+// Reading progress and back-to-top
+const progressEl=document.getElementById('scrollProgress'),topBtn=document.getElementById('backToTop');
+function refreshScrollUI(){const max=document.documentElement.scrollHeight-innerHeight;progressEl.style.width=(max>0?scrollY/max*100:0)+'%';topBtn.classList.toggle('show',scrollY>450)}
+addEventListener('scroll',refreshScrollUI,{passive:true});topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));refreshScrollUI();
+
+// Reveal animation
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+
+  document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+} else {
+  document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
+}
+
+// Plan buttons prefill enquiry subject
+document.querySelectorAll(".plan-contact").forEach(button => {
+  button.addEventListener("click", () => {
+    const subject = document.getElementById("visitorSubject");
+    const planName = (button.dataset.plan || "").split(" - ")[0];
+    subject.value = planName || "Other Enquiry";
+  });
+});
+
+// WhatsApp enquiry form
+const WHATSAPP_NUMBER = "919135766040";
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("visitorName").value.trim();
+  const email = document.getElementById("visitorEmail").value.trim();
+  const subject = document.getElementById("visitorSubject").value.trim();
+  const budget = document.getElementById("visitorBudget").value.trim();
+  const message = document.getElementById("visitorMessage").value.trim();
+
+  if (!name || !email || !subject || !budget || !message) {
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  const text = `Hello Aaditya!
+
+Name: ${name}
+Email: ${email}
+Project/Service: ${subject}
+Approx. Budget: ${budget}
+
+Message:
+${message}`;
+
+  const whatsappURL =
+    "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+
+  window.open(whatsappURL, "_blank", "noopener");
+});
+
+// ------------------------------------
+// THREE.JS 3D BACKGROUND + GLOBE
+// ------------------------------------
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const mobileDevice = window.matchMedia("(max-width: 700px)").matches;
+const lowPower = mobileDevice ||
+  (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+
+let backgroundRenderer = null;
+let heroRenderer = null;
+let animationId = null;
+
+const pointer = {x:0,y:0};
+let currentPointer = {x:0,y:0};
+let isPageVisible = !document.hidden;
+
+function createGlobe(THREE, scene, lowPowerMode) {
+  const globeGroup = new THREE.Group();
+  scene.add(globeGroup);
+
+  const radius = 1.48;
+
+  // Ocean sphere
+  const oceanGeometry = new THREE.SphereGeometry(radius, 48, 36);
+  const oceanMaterial = new THREE.MeshPhongMaterial({
+    color:0x102c55,
+    emissive:0x071b3d,
+    emissiveIntensity:0.7,
+    shininess:45,
+    transparent:true,
+    opacity:0.96
+  });
+  const ocean = new THREE.Mesh(oceanGeometry, oceanMaterial);
+  globeGroup.add(ocean);
+
+  // Latitude and longitude wireframe
+  const gridGeometry = new THREE.SphereGeometry(radius * 1.006, 24, 16);
+  const gridMaterial = new THREE.MeshBasicMaterial({
+    color:0x55dff4,
+    wireframe:true,
+    transparent:true,
+    opacity:0.17
+  });
+  const grid = new THREE.Mesh(gridGeometry, gridMaterial);
+  globeGroup.add(grid);
+
+  // Dotted continent-like land shapes
+  const landPoints = [];
+
+  const landRegions = [
+    {lat:48, lon:-105, rx:25, ry:42},
+    {lat:18, lon:-78, rx:17, ry:23},
+    {lat:-18, lon:-62, rx:29, ry:17},
+    {lat:5, lon:20, rx:31, ry:23},
+    {lat:45, lon:55, rx:20, ry:35},
+    {lat:28, lon:105, rx:26, ry:48},
+    {lat:-24, lon:135, rx:15, ry:25},
+    {lat:-75, lon:10, rx:7, ry:65}
+  ];
+
+  const latStep = lowPowerMode ? 7 : 5;
+  const lonStep = lowPowerMode ? 7 : 5;
+
+  for (let lat = -80; lat <= 80; lat += latStep) {
+    for (let lon = -180; lon < 180; lon += lonStep) {
+      let land = false;
+
+      for (const region of landRegions) {
+        let lonDifference = Math.abs(lon - region.lon);
+        if (lonDifference > 180) lonDifference = 360 - lonDifference;
+
+        const dx = lonDifference / region.ry;
+        const dy = (lat - region.lat) / region.rx;
+
+        if (dx * dx + dy * dy < 1) {
+          land = true;
+          break;
+        }
+      }
+
+      if (land) {
+        const phi = (90 - lat) * Math.PI / 180;
+        const theta = (lon + 180) * Math.PI / 180;
+
+        const x = -radius * 1.012 * Math.sin(phi) * Math.cos(theta);
+        const y = radius * 1.012 * Math.cos(phi);
+        const z = radius * 1.012 * Math.sin(phi) * Math.sin(theta);
+
+        landPoints.push(x,y,z);
+      }
+    }
+  }
+
+  const landGeometry = new THREE.BufferGeometry();
+  landGeometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(landPoints,3)
+  );
+
+  const landMaterial = new THREE.PointsMaterial({
+    color:0x64f2d4,
+    size:lowPowerMode ? 0.035 : 0.042,
+    transparent:true,
+    opacity:0.95,
+    sizeAttenuation:true
+  });
+
+  const landDots = new THREE.Points(landGeometry,landMaterial);
+  globeGroup.add(landDots);
+
+  // Atmosphere glow
+  const glow = new THREE.Mesh(
+    new THREE.SphereGeometry(radius * 1.075, 32, 24),
+    new THREE.MeshBasicMaterial({
+      color:0x6b83ff,
+      transparent:true,
+      opacity:0.08,
+      side:THREE.BackSide
+    })
+  );
+  globeGroup.add(glow);
+
+  // Outer orbital ring
+  const orbit = new THREE.Mesh(
+    new THREE.TorusGeometry(2.02,0.018,8,100),
+    new THREE.MeshBasicMaterial({
+      color:0x9b70ff,
+      transparent:true,
+      opacity:0.8
+    })
+  );
+  orbit.rotation.x = 1.12;
+  orbit.rotation.y = 0.25;
+  globeGroup.add(orbit);
+
+  // Second orbit ring
+  const orbit2 = new THREE.Mesh(
+    new THREE.TorusGeometry(1.88,0.009,6,100),
+    new THREE.MeshBasicMaterial({
+      color:0x54e8ef,
+      transparent:true,
+      opacity:0.5
+    })
+  );
+  orbit2.rotation.x = 0.55;
+  orbit2.rotation.y = 1.0;
+  globeGroup.add(orbit2);
+
+  // Orbiting satellites
+  const satellites = [];
+  const satelliteCount = lowPowerMode ? 2 : 4;
+
+  for (let i = 0; i < satelliteCount; i++) {
+    const satellite = new THREE.Mesh(
+      new THREE.OctahedronGeometry(0.09,0),
+      new THREE.MeshStandardMaterial({
+        color:i % 2 ? 0x54e8ef : 0xb08aff,
+        emissive:i % 2 ? 0x075b69 : 0x35126d,
+        emissiveIntensity:1.1,
+        metalness:0.5,
+        roughness:0.25
+      })
+    );
+
+    globeGroup.add(satellite);
+    satellites.push({
+      mesh:satellite,
+      angle:(i / satelliteCount) * Math.PI * 2,
+      radius:2.0 + (i % 2) * 0.2,
+      speed:0.45 + i * 0.08
+    });
+  }
+
+  // Clickable glowing connection points on the globe.
+  const hotspots = [];
+  const locations = [
+    {name:"India", detail:"Web projects & digital creativity", lat:22, lon:78},
+    {name:"Europe", detail:"Creative web experiences", lat:50, lon:12},
+    {name:"North America", detail:"Digital products & platforms", lat:38, lon:-98},
+    {name:"Asia Pacific", detail:"Technology & collaboration", lat:5, lon:125}
+  ];
+  locations.forEach(location => {
+    const phi = (90 - location.lat) * Math.PI / 180;
+    const theta = (location.lon + 180) * Math.PI / 180;
+    const marker = new THREE.Mesh(
+      new THREE.SphereGeometry(0.065, 12, 10),
+      new THREE.MeshBasicMaterial({color:0x54e8ef})
+    );
+    marker.position.set(
+      -radius * 1.045 * Math.sin(phi) * Math.cos(theta),
+      radius * 1.045 * Math.cos(phi),
+      radius * 1.045 * Math.sin(phi) * Math.sin(theta)
+    );
+    marker.userData = location;
+    globeGroup.add(marker);
+    const halo = new THREE.Mesh(
+      new THREE.SphereGeometry(0.12, 10, 8),
+      new THREE.MeshBasicMaterial({color:0x54e8ef,transparent:true,opacity:0.18})
+    );
+    halo.position.copy(marker.position);
+    globeGroup.add(halo);
+    hotspots.push(marker);
+  });
+
+  return {
+    group:globeGroup,
+    globe:ocean,
+    grid,
+    landDots,
+    orbit,
+    orbit2,
+    satellites,
+    hotspots
+  };
+}
+
+function load3D() {
+  const heroCanvas = document.getElementById("hero3d");
+  const bgCanvas = document.getElementById("bgCanvas");
+
+  if (!window.THREE || !heroCanvas || !bgCanvas) return;
+
+  try {
+    const THREE = window.THREE;
+
+    // HERO RENDERER
+    heroRenderer = new THREE.WebGLRenderer({
+      canvas:heroCanvas,
+      alpha:true,
+      antialias:!lowPower,
+      powerPreference:"low-power"
+    });
+
+    heroRenderer.setPixelRatio(
+      Math.min(window.devicePixelRatio || 1, lowPower ? 1.15 : 1.5)
+    );
+    heroRenderer.setSize(heroCanvas.clientWidth, heroCanvas.clientHeight, false);
+    heroRenderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const heroScene = new THREE.Scene();
+
+    const heroCamera = new THREE.PerspectiveCamera(
+      42,
+      heroCanvas.clientWidth / Math.max(heroCanvas.clientHeight,1),
+      0.1,
+      100
+    );
+    heroCamera.position.set(0,0,7.5);
+
+    const globe = createGlobe(THREE, heroScene, lowPower);
+    globe.group.scale.setScalar(1.02);
+
+    const globeRaycaster = new THREE.Raycaster();
+    const globePointer = new THREE.Vector2();
+    const globeInfo = document.getElementById("globeInfo");
+    heroCanvas.addEventListener("click", event => {
+      const rect = heroCanvas.getBoundingClientRect();
+      globePointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      globePointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+      globeRaycaster.setFromCamera(globePointer, heroCamera);
+      const hits = globeRaycaster.intersectObjects(globe.hotspots, false);
+      if (hits.length && globeInfo) {
+        const place = hits[0].object.userData;
+        globeInfo.innerHTML = "<strong>" + place.name + "</strong><small>" + place.detail + "</small>";
+        globeInfo.style.display = "block";
+        clearTimeout(globeInfo._hideTimer);
+        globeInfo._hideTimer = setTimeout(() => { globeInfo.style.display = "none"; }, 2600);
+      }
+    });
+
+    // Floating 3D shapes
+    const floatingObjects = [];
+    const shapeCount = lowPower ? 3 : 6;
+
+    for (let i = 0; i < shapeCount; i++) {
+      const geometry = i % 2 === 0
+        ? new THREE.OctahedronGeometry(0.16 + Math.random() * 0.08,0)
+        : new THREE.TorusGeometry(0.15,0.035,8,24);
+
+      const material = new THREE.MeshStandardMaterial({
+        color:i % 2 === 0 ? 0x9b70ff : 0x54e8ef,
+        metalness:0.55,
+        roughness:0.25,
+        emissive:i % 2 === 0 ? 0x32105d : 0x064c58,
+        emissiveIntensity:0.6
       });
+
+      const mesh = new THREE.Mesh(geometry,material);
+      const angle = (i / shapeCount) * Math.PI * 2;
+      const radius = 2.5 + Math.random() * 0.25;
+
+      mesh.position.set(
+        Math.cos(angle) * radius,
+        Math.sin(angle) * radius * 0.7,
+        (Math.random() - 0.5) * 0.8
+      );
+
+      heroScene.add(mesh);
+      floatingObjects.push({mesh,angle,radius,speed:0.2 + Math.random() * 0.2});
     }
 
-    // Footer year
-    document.getElementById("year").textContent = new Date().getFullYear();
+    heroScene.add(new THREE.AmbientLight(0xffffff,1.5));
 
-    // Dark / light theme
-    const themeToggle = document.getElementById("themeToggle");
+    const light1 = new THREE.PointLight(0x9b70ff,28,15);
+    light1.position.set(3,3,5);
+    heroScene.add(light1);
 
-    themeToggle.addEventListener("click", function () {
-      const isLight = document.body.classList.toggle("light");
-      themeToggle.textContent = isLight ? "☾" : "☀";
-      themeToggle.setAttribute(
-        "aria-label",
-        isLight ? "Switch to dark theme" : "Switch to light theme"
-      );
+    const light2 = new THREE.PointLight(0x55e8ef,18,15);
+    light2.position.set(-3,-2,4);
+    heroScene.add(light2);
+
+    // BACKGROUND PARTICLES
+    backgroundRenderer = new THREE.WebGLRenderer({
+      canvas:bgCanvas,
+      alpha:true,
+      antialias:false,
+      powerPreference:"low-power"
     });
 
-    // Mobile navigation
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+    backgroundRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,1.1));
+    backgroundRenderer.setSize(window.innerWidth,window.innerHeight,false);
 
-    menuToggle.addEventListener("click", function () {
-      const isOpen = navLinks.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-      menuToggle.textContent = isOpen ? "✕" : "☰";
+    const backgroundScene = new THREE.Scene();
+    const backgroundCamera = new THREE.PerspectiveCamera(
+      60,
+      window.innerWidth / window.innerHeight,
+      0.1,
+      100
+    );
+    backgroundCamera.position.z = 10;
+
+    const particleCount = lowPower ? 22 : 55;
+    const particlePositions = new Float32Array(particleCount * 3);
+
+    for (let i = 0; i < particleCount; i++) {
+      particlePositions[i*3] = (Math.random() - 0.5) * 17;
+      particlePositions[i*3+1] = (Math.random() - 0.5) * 12;
+      particlePositions[i*3+2] = (Math.random() - 0.5) * 8;
+    }
+
+    const particleGeometry = new THREE.BufferGeometry();
+    particleGeometry.setAttribute(
+      "position",
+      new THREE.BufferAttribute(particlePositions,3)
+    );
+
+    const particleMaterial = new THREE.PointsMaterial({
+      color:0x9b83ff,
+      size:lowPower ? 0.035 : 0.05,
+      transparent:true,
+      opacity:0.55,
+      sizeAttenuation:true
     });
 
-    navLinks.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open menu");
-        menuToggle.textContent = "☰";
-      });
-    });
+    const particles = new THREE.Points(particleGeometry,particleMaterial);
+    backgroundScene.add(particles);
 
-    // Project filters
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const projectCards = document.querySelectorAll(".project-card");
+    // ANIMATION
+    const clock = new THREE.Clock();
+    let frameCounter = 0;
 
-    filterButtons.forEach(function (button) {
-      button.addEventListener("click", function () {
-        filterButtons.forEach(function (item) {
-          item.classList.remove("active");
-        });
-
-        button.classList.add("active");
-        const filter = button.dataset.filter;
-
-        projectCards.forEach(function (card) {
-          const matches =
-            filter === "all" || card.dataset.category === filter;
-
-          card.hidden = !matches;
-        });
-      });
-    });
-
-    // Warn when a project URL is still a placeholder
-    document.querySelectorAll(".project-url").forEach(function (link) {
-      link.addEventListener("click", function (event) {
-        if (link.getAttribute("href") === "#") {
-          event.preventDefault();
-          alert(
-            "Add the published URL for " +
-            link.dataset.project +
-            " to this project card in index.html."
-          );
-        }
-      });
-    });
-
-    // Contact form: prepare a WhatsApp message
-    document.getElementById("contactForm").addEventListener("submit", function (event) {
-      event.preventDefault();
-
-      const phone = SITE_CONFIG.whatsapp;
-
-      if (!/^91\d{10}$/.test(phone)) {
-        alert("Please add your real WhatsApp number in SITE_CONFIG at the bottom of index.html.");
+    function animate() {
+      if (!isPageVisible) {
+        animationId = null;
         return;
       }
 
-      const name = document.getElementById("name").value.trim();
-      const service = document.getElementById("service").value;
-      const message = document.getElementById("message").value.trim();
+      animationId = requestAnimationFrame(animate);
 
-      const enquiry =
-        "Hello Aaditya! I am interested in discussing a website project.\n\n" +
-        "Name: " + name + "\n" +
-        "Service: " + service + "\n" +
-        "Project details: " + message;
+      frameCounter++;
+      if (lowPower && frameCounter % 2 !== 0) return;
 
-      const url =
-        "https://wa.me/" + phone +
-        "?text=" + encodeURIComponent(enquiry);
+      const time = clock.getElapsedTime();
 
-      window.open(url, "_blank", "noopener,noreferrer");
+      currentPointer.x += (pointer.x - currentPointer.x) * 0.035;
+      currentPointer.y += (pointer.y - currentPointer.y) * 0.035;
+
+      {
+        // Keep the globe visibly moving: slow rotation + a clearer floating motion.
+        // This also works when the operating system requests reduced CSS motion.
+        globe.group.rotation.y = time * 0.24 + currentPointer.x * 0.15;
+        globe.group.rotation.x = Math.sin(time * 0.32) * 0.10 + currentPointer.y * 0.08;
+        globe.group.position.y = Math.sin(time * 1.05) * 0.16;
+        globe.group.position.x = Math.sin(time * 0.55) * 0.035;
+
+        globe.orbit.rotation.z = time * 0.16;
+        globe.orbit2.rotation.z = -time * 0.12;
+
+        globe.satellites.forEach(item => {
+          const angle = item.angle + time * item.speed;
+          item.mesh.position.set(
+            Math.cos(angle) * item.radius,
+            Math.sin(angle) * item.radius * 0.72,
+            Math.sin(angle * 1.5) * 0.35
+          );
+          item.mesh.rotation.x = time * 0.8;
+          item.mesh.rotation.y = time * 0.7;
+        });
+
+        floatingObjects.forEach(item => {
+          const angle = item.angle + time * item.speed;
+          item.mesh.position.x = Math.cos(angle) * item.radius;
+          item.mesh.position.y = Math.sin(angle) * item.radius * 0.7;
+          item.mesh.rotation.x = time * 0.4;
+          item.mesh.rotation.y = time * 0.5;
+        });
+
+        particles.rotation.y = time * 0.008;
+        particles.rotation.x = time * 0.004;
+
+        heroCamera.position.x = currentPointer.x * 0.2;
+        heroCamera.position.y = -currentPointer.y * 0.15;
+      }
+
+      heroCamera.lookAt(0,0,0);
+      heroRenderer.render(heroScene,heroCamera);
+      backgroundRenderer.render(backgroundScene,backgroundCamera);
+    }
+
+    function startAnimation() {
+      if (!animationId && isPageVisible) {
+        clock.start();
+        animate();
+      }
+    }
+
+    function resizeScenes() {
+      const width = heroCanvas.clientWidth;
+      const height = heroCanvas.clientHeight;
+
+      heroCamera.aspect = width / Math.max(height,1);
+      heroCamera.updateProjectionMatrix();
+      heroRenderer.setSize(width,height,false);
+
+      backgroundCamera.aspect = window.innerWidth / window.innerHeight;
+      backgroundCamera.updateProjectionMatrix();
+      backgroundRenderer.setSize(window.innerWidth,window.innerHeight,false);
+    }
+
+    let resizeTimer;
+    window.addEventListener("resize",() => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(resizeScenes,150);
+    },{passive:true});
+
+    window.addEventListener("pointermove",e => {
+      pointer.x = (e.clientX / window.innerWidth - 0.5) * 2;
+      pointer.y = (e.clientY / window.innerHeight - 0.5) * 2;
+    },{passive:true});
+
+    document.addEventListener("visibilitychange",() => {
+      isPageVisible = !document.hidden;
+      if (!isPageVisible) {
+        if (animationId) cancelAnimationFrame(animationId);
+        animationId = null;
+      } else {
+        startAnimation();
+      }
     });
 
-    // Back-to-top button
-    const backTop = document.getElementById("backTop");
+    startAnimation();
 
-    window.addEventListener("scroll", function () {
-      backTop.classList.toggle("show", window.scrollY > 400);
-    }, { passive: true });
+  } catch (error) {
+    console.error("3D scene could not be initialized:", error);
+    const status = document.getElementById("globeStatus");
+    if (status) status.textContent = "3D INITIALIZATION ERROR — OPEN CONSOLE";
+    // Do not hide the hero canvas: keeping it visible makes loading/rendering
+    // problems easier to diagnose instead of leaving an empty hero area.
+  }
+}
 
-    backTop.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  </script>
+// Load Three.js with CDN fallback. If one CDN is blocked, try the next one.
+window.addEventListener("load", () => {
+  const sources = [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js",
+    "https://unpkg.com/three@0.160.0/build/three.min.js"
+  ];
+
+  let sourceIndex = 0;
+  const heroCanvas = document.getElementById("hero3d");
+  const status = document.getElementById("globeStatus");
+
+  function loadNextSource() {
+    if (window.THREE) {
+      if (status) status.textContent = "3D GLOBE ACTIVE";
+      load3D();
+      return;
+    }
+    if (sourceIndex >= sources.length) {
+      if (status) status.textContent = "3D LIBRARY COULD NOT LOAD — CHECK INTERNET";
+      console.error("Three.js could not be loaded from the available CDNs.");
+      return; // Keep the canvas and orbit decoration visible; don't hide it.
+    }
+
+    const script = document.createElement("script");
+    script.src = sources[sourceIndex++];
+    script.async = true;
+    script.onload = () => {
+      if (window.THREE) {
+        if (status) status.textContent = "3D GLOBE ACTIVE";
+        load3D();
+      } else {
+        script.remove();
+        loadNextSource();
+      }
+    };
+    script.onerror = () => {
+      script.remove();
+      loadNextSource();
+    };
+    document.head.appendChild(script);
+  }
+
+  loadNextSource();
+});
+</script>
 </body>
 </html>
