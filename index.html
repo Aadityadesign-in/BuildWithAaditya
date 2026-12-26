@@ -12,6 +12,8 @@
 <meta property="og:image" content="profile.jpg"><meta name="twitter:card" content="summary_large_image">
 <title>BuildWithAaditya | Creative Developer</title>
 
+<!-- BA favicon -->
+ <link rel="icon" href="./profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -257,7 +259,7 @@ nav{
   padding:0 20px;margin-top:-47px;position:relative;z-index:2;
 }
 .avatar{
-  width:105px;height:105px;border-radius:25px;
+  width:120px;height:120px;border-radius:27px;
   border:5px solid var(--panel);object-fit:cover;background:#242039;
 }
 .profile-heading{padding-bottom:8px}
@@ -377,6 +379,20 @@ nav{
 .collab h2{font:700 clamp(25px,4vw,39px) 'Space Grotesk',sans-serif;margin-bottom:12px}
 .collab p{max-width:610px;color:#c6c0df;font-size:13px;line-height:1.9}
 
+
+/* PROJECT HIGHLIGHTS & EXPERIENCE */
+.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.experience-card{padding:23px;border:1px solid var(--line);border-radius:17px;background:var(--panel);min-height:190px;display:flex;flex-direction:column;gap:12px;transition:.25s}
+.experience-card:hover{transform:translateY(-5px);border-color:#9b70ff88;box-shadow:var(--shadow)}
+.experience-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#9b70ff22;color:var(--cyan);font-size:22px}
+.experience-card h3{font:700 17px 'Space Grotesk',sans-serif}
+.experience-card p{font-size:12px;line-height:1.85;color:var(--muted)}
+.experience-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.experience-tags span{font-size:9px;font-weight:800;letter-spacing:.4px;color:var(--cyan);border:1px solid #54e8ef33;background:#54e8ef0b;padding:6px 8px;border-radius:20px}
+.experience-note{margin-top:16px;color:var(--muted);font-size:10px;line-height:1.8}
+@media(max-width:900px){.experience-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.experience-grid{grid-template-columns:1fr}.experience-card{min-height:unset}}
+
 /* CONTACT */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
 .contact-card{
@@ -452,7 +468,7 @@ footer a:last-child{font-size:11px;color:var(--cyan)}
   .process-grid{grid-template-columns:1fr 1fr}
   .profile-panel{padding:15px}
   .profile-main{padding:0 10px;gap:12px}
-  .avatar{width:85px;height:85px;border-radius:19px}
+  .avatar{width:96px;height:96px;border-radius:21px}
   .profile-heading h3{font-size:20px}
   .profile-content{padding:23px 10px 8px}
   .collab{padding:27px;align-items:flex-start;flex-direction:column}
@@ -505,7 +521,7 @@ body.custom-cursor .cursor-ring.is-hover{width:48px;height:48px;border-color:#54
       <a href="#projects">Projects</a>
       <a href="#services">Services</a>
       <a href="#plans">Plans</a>
-      <a href="#feedback">Feedback</a>
+      <a href="#feedback">Experience</a>
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-actions">
@@ -534,7 +550,7 @@ body.custom-cursor .cursor-ring.is-hover{width:48px;height:48px;border-color:#54
         <a class="btn btn-outline" href="#contact">Work With Me</a>
       </div>
       <div class="socials">
-        <a href="https://github.com/" target="_blank" rel="noopener">GH</a>
+        <a href="https://github.com/aadityadesign-in" target="_blank" rel="noopener noreferrer">GH</a>
         <a href="https://www.linkedin.com/" target="_blank" rel="noopener">IN</a>
         <a href="https://www.instagram.com/" target="_blank" rel="noopener">IG</a>
       </div>
@@ -613,76 +629,74 @@ body.custom-cursor .cursor-ring.is-hover{width:48px;height:48px;border-color:#54
   <div class="container reveal">
     <div class="section-head">
       <div>
-        <div class="mini-label">SELECTED WORK</div>
-        <h2>Things I've <span class="gradient">Been Building.</span></h2>
-        <p>A selection of website and digital project concepts.</p>
+        <div class="mini-label">PORTFOLIO SHOWCASE</div>
+        <h2>Projects Across <span class="gradient">Different Industries.</span></h2>
+        <p>Explore website designs, digital platforms, education projects, creative brands and interactive experiences.</p>
       </div>
-      <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-outline" href="https://github.com/aadityadesign-in" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </div>
     <div class="project-toolbar" aria-label="Filter projects">
-      <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
-      <button class="filter-btn" type="button" data-filter="website">Websites</button>
-      <button class="filter-btn" type="button" data-filter="tools">Tools & Platforms</button>
-      <button class="filter-btn" type="button" data-filter="creative">3D & Creative</button>
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+      <button class="filter-btn" type="button" data-filter="business" aria-pressed="false">Business Websites</button>
+      <button class="filter-btn" type="button" data-filter="education" aria-pressed="false">Education</button>
+      <button class="filter-btn" type="button" data-filter="creative" aria-pressed="false">Creative & Lifestyle</button>
+      <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools & Platforms</button>
+      <button class="filter-btn" type="button" data-filter="gaming" aria-pressed="false">Games & Interactive</button>
     </div>
-    <div class="projects-grid">
-      <article class="project-card" data-category="tools" tabindex="0" role="button" aria-label="UtilityBox India project details">
-        <div class="project-art art1"><span>📚</span></div>
-        <div class="project-info">
-          <h3>UtilityBox India</h3>
-          <p>A multi-purpose platform concept with useful online tools and services.</p>
-          <div class="project-meta"><span class="project-type">WEB PLATFORM</span><a class="project-link" href="https://aadityadesign-in.github.io/UtilityBox-India/" target="_blank" rel="noopener">View Project ↗</a></div>
-        </div>
+    <div class="projects-grid" id="projectsGrid">
+      <article class="project-card" data-category="tools" tabindex="0" role="group">
+        <div class="project-art art1"><span>🤖</span></div><div class="project-info"><h3>AI Tools Hub</h3><p>A directory-style experience for discovering useful AI tools and resources.</p><div class="project-meta"><span class="project-type">AI / WEB PLATFORM</span><a class="project-link" href="https://aadityadesign-in.github.io/AI-Tools-Hub/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-      <article class="project-card" data-category="website" tabindex="0" role="button" aria-label="UtsavSandesh project details">
-        <div class="project-art art2"><span>🎉</span></div>
-        <div class="project-info">
-          <h3>UtsavSandesh</h3>
-          <p>A festival-focused website concept for greetings and seasonal content.</p>
-          <div class="project-meta"><span class="project-type">WEB EXPERIENCE</span><a class="project-link" href="https://aadityadesign-in.github.io/UtsavSandesh/" target="_blank" rel="noopener">View Project ↗</a></div>
-        </div>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art2"><span>🏥</span></div><div class="project-info"><h3>Gandhi Physiotherapy Center</h3><p>A professional healthcare website concept for a physiotherapy centre.</p><div class="project-meta"><span class="project-type">HEALTHCARE WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/Gandhi-Physiotherapy-Center/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-      <article class="project-card" data-category="tools" tabindex="0" role="button" aria-label="Smart Study Bot project details">
-        <div class="project-art art3"><span>🎓</span></div>
-        <div class="project-info">
-          <h3>Smart Study Bot</h3>
-          <p>An educational assistant concept for learning, quizzes and doubt support.</p>
-          <div class="project-meta"><span class="project-type">EDTECH</span><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">View Project ↗</a></div>
-        </div>
+      <article class="project-card" data-category="creative" tabindex="0" role="group">
+        <div class="project-art art3"><span>🎨</span></div><div class="project-info"><h3>MasterArt</h3><p>A creative brand website concept with a visual-first presentation.</p><div class="project-meta"><span class="project-type">CREATIVE WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/masterart/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-      <article class="project-card" data-category="creative" tabindex="0" role="button" aria-label="NEON RUSH 3D project details">
-        <div class="project-art art4"><span>🚀</span></div>
-        <div class="project-info">
-          <h3>NEON RUSH 3D</h3>
-          <p>A browser-based 3D game project with a futuristic visual direction.</p>
-          <div class="project-meta"><span class="project-type">3D GAME</span><a class="project-link" href="https://aadityadesign-in.github.io/neon-rush-3d/" target="_blank" rel="noopener">View Project ↗</a></div>
-        </div>
+      <article class="project-card" data-category="education" tabindex="0" role="group">
+        <div class="project-art art4"><span>🎓</span></div><div class="project-info"><h3>Mentor Classes</h3><p>An educational institute website for presenting courses and student enquiries.</p><div class="project-meta"><span class="project-type">EDUCATION WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/mentorclasses/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-       <article class="project-card" data-category="creative" tabindex="0" role="button" aria-label="NEON RUSH 3D project details">
-        <div class="project-art art4"><span>🚀</span></div>
-        <div class="project-info">
-          <h3>PLAY ZONE</h3>
-          <p>A browser-based 3D game project with a futuristic visual direction.</p>
-          <div class="project-meta"><span class="project-type">3D GAME</span><a class="project-link" href="https://aadityadesign-in.github.io/play-zone.com/" target="_blank" rel="noopener">View Project ↗</a></div>
-        </div>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art5"><span>💇</span></div><div class="project-info"><h3>Salon Website</h3><p>A service-focused website concept for a salon and beauty business.</p><div class="project-meta"><span class="project-type">SALON / BEAUTY</span><a class="project-link" href="https://aadityadesign-in.github.io/Salon/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-      <article class="project-card" data-category="website" tabindex="0" role="button" aria-label="Coaching Websites project details">
-        <div class="project-art art5"><span>💻</span></div>
-        <div class="project-info">
-          <h3>Coaching Websites</h3>
-          <p>Website concepts for educational institutes and coaching businesses.</p>
-          <div class="project-meta"><span class="project-type">WEB DESIGN</span><a class="project-link" href="https://aadityadesign-in.github.io/mentorclasses/" target="_blank" rel="noopener">Enquire ↗</a></div>
-        </div>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art6"><span>🏋️</span></div><div class="project-info"><h3>IRON PLUSE</h3><p>A fitness and gym website concept for showcasing facilities and services.</p><div class="project-meta"><span class="project-type">FITNESS WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/IRON-PLUSE/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
       </article>
-      <article class="project-card" data-category="creative" tabindex="0" role="button" aria-label="AI Tools Hub project details">
-        <div class="project-art art6"><span>🌐</span></div>
-        <div class="project-info">
-          <h3>AI Tools Hub</h3>
-          <p>A concept for discovering and organizing useful AI-powered tools.</p>
-          <div class="project-meta"><span class="project-type">WEB CONCEPT</span><a class="project-link" href=" https://aadityadesign-in.github.io/AI-Tools-Hub/">Enquire ↗</a></div>
-        </div>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art1"><span>☕</span></div><div class="project-info"><h3>Coffee Website</h3><p>A café-style website concept for presenting a coffee brand and its menu.</p><div class="project-meta"><span class="project-type">CAFE / FOOD</span><a class="project-link" href="https://aadityadesign-in.github.io/Coffee/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art2"><span>🍽️</span></div><div class="project-info"><h3>TRIBE KITCHEN</h3><p>A restaurant website concept for food discovery and brand presentation.</p><div class="project-meta"><span class="project-type">RESTAURANT WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/TRIBE-KITCHEN/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="creative" tabindex="0" role="group">
+        <div class="project-art art3"><span>🧵</span></div><div class="project-info"><h3>THREAD CRAFT</h3><p>A fashion and clothing brand website concept with product-focused styling.</p><div class="project-meta"><span class="project-type">FASHION / RETAIL</span><a class="project-link" href="https://aadityadesign-in.github.io/THREAD-CRAFT/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="education" tabindex="0" role="group">
+        <div class="project-art art4"><span>📘</span></div><div class="project-info"><h3>NoDoubts English Classes</h3><p>An English learning and coaching website concept for course information and enquiries.</p><div class="project-meta"><span class="project-type">EDUCATION WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/NoDoubts-English-Classes/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="business" tabindex="0" role="group">
+        <div class="project-art art5"><span>🩺</span></div><div class="project-info"><h3>Mother's Care Poly Clinic</h3><p>A clinic website concept for healthcare information and patient enquiries.</p><div class="project-meta"><span class="project-type">HEALTHCARE WEBSITE</span><a class="project-link" href="https://aadityadesign-in.github.io/Mother-s-Care-Poly-Clinic/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="gaming" tabindex="0" role="group">
+        <div class="project-art art6"><span>🚀</span></div><div class="project-info"><h3>NEON RUSH 3D</h3><p>A browser-based 3D game project with a futuristic visual direction.</p><div class="project-meta"><span class="project-type">3D GAME</span><a class="project-link" href="https://aadityadesign-in.github.io/neon-rush-3d/" target="_blank" rel="noopener noreferrer">Play / Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="gaming" tabindex="0" role="group">
+        <div class="project-art art1"><span>🕹️</span></div><div class="project-info"><h3>Play Zone</h3><p>A browser-based gaming project and interactive entertainment experience.</p><div class="project-meta"><span class="project-type">GAMING PROJECT</span><a class="project-link" href="https://aadityadesign-in.github.io/play-zone.com/" target="_blank" rel="noopener noreferrer">Play / Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="tools" tabindex="0" role="group">
+        <div class="project-art art2"><span>🧰</span></div><div class="project-info"><h3>UtilityBox India</h3><p>A multi-purpose platform concept bringing useful online tools into one place.</p><div class="project-meta"><span class="project-type">WEB PLATFORM / PWA</span><a class="project-link" href="https://aadityadesign-in.github.io/UtilityBox-India/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="creative" tabindex="0" role="group">
+        <div class="project-art art3"><span>🎉</span></div><div class="project-info"><h3>UtsavSandesh</h3><p>A festival-focused web experience for greetings and seasonal content.</p><div class="project-meta"><span class="project-type">FESTIVAL / CREATIVE</span><a class="project-link" href="https://aadityadesign-in.github.io/UtsavSandesh/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a></div></div>
+      </article>
+      <article class="project-card" data-category="education" tabindex="0" role="group">
+        <div class="project-art art4"><span>🤖</span></div><div class="project-info"><h3>Smart Study Bot</h3><p>An educational assistant project concept for learning support, quizzes and doubts.</p><div class="project-meta"><span class="project-type">EDTECH PROJECT</span><span class="project-link">Preview on request</span></div></div>
+      </article>
+      <article class="project-card" data-category="tools" tabindex="0" role="group">
+        <div class="project-art art5"><span>🚀</span></div><div class="project-info"><h3>GROW UP SKILL (GUS)</h3><p>An online learning and digital skills platform project with courses and learner features.</p><div class="project-meta"><span class="project-type">LEARNING PLATFORM</span><span class="project-link">Preview on request</span></div></div>
       </article>
     </div>
+    <p class="plan-note">Note: Project links open the public previews supplied for this portfolio. Some projects may be demos, concepts or works in progress; please review each live preview for its current status.</p>
   </div>
 </section>
 
@@ -791,22 +805,55 @@ body.custom-cursor .cursor-ring.is-hover{width:48px;height:48px;border-color:#54
   </div>
 </section>
 
-<!-- CLIENT FEEDBACK -->
+<!-- PROJECT HIGHLIGHTS & EXPERIENCE -->
 <section class="section" id="feedback">
   <div class="container reveal">
     <div class="section-head">
       <div>
-        <div class="mini-label">TRUST & EXPERIENCE</div>
-        <h2>Client <span class="gradient">Feedback.</span></h2>
-        <p>Real feedback matters. This section is ready for verified client reviews.</p>
+        <div class="mini-label">WORK & EXPERIENCE</div>
+        <h2>Project <span class="gradient">Highlights.</span></h2>
+        <p>A look at the types of websites and digital experiences built across different industries.</p>
       </div>
     </div>
-    <div class="testimonial-grid">
-      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Your project feedback will appear here after a completed client project.”</p></div><div class="feedback-author">Client review slot 01<small>Replace with real client name and project</small></div></article>
-      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Add a genuine review describing the client's experience, communication and final delivery.”</p></div><div class="feedback-author">Client review slot 02<small>Replace with verified feedback</small></div></article>
-      <article class="feedback-card"><div><div class="feedback-stars">★★★★★</div><p>“Only publish feedback with the client's permission. No sample review is presented as a real testimonial.”</p></div><div class="feedback-author">Client review slot 03<small>Ready for your next project</small></div></article>
+    <div class="experience-grid">
+      <article class="experience-card">
+        <div class="experience-icon">🏥</div>
+        <h3>Healthcare & Wellness</h3>
+        <p>Website concepts for healthcare and wellness businesses, with clear service information and enquiry-focused layouts.</p>
+        <div class="experience-tags"><span>GANDHI PHYSIOTHERAPY</span><span>MOTHER'S CARE CLINIC</span></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon">🎓</div>
+        <h3>Education & Learning</h3>
+        <p>Education website projects designed to present classes, learning information and ways for students to enquire.</p>
+        <div class="experience-tags"><span>MENTOR CLASSES</span><span>NODOUBTS ENGLISH</span><span>SMART STUDY BOT</span></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon">🛍️</div>
+        <h3>Business & Lifestyle</h3>
+        <p>Brand-focused website concepts for local services, food, fashion, fitness and lifestyle businesses.</p>
+        <div class="experience-tags"><span>SALON</span><span>IRON PLUSE</span><span>COFFEE</span><span>TRIBE KITCHEN</span><span>THREAD CRAFT</span></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon">🧰</div>
+        <h3>Tools & Web Platforms</h3>
+        <p>Utility and learning platform concepts that bring multiple features and information together in one web experience.</p>
+        <div class="experience-tags"><span>AI TOOLS HUB</span><span>UTILITYBOX INDIA</span><span>GROW UP SKILL</span></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon">🎨</div>
+        <h3>Creative & Event Experiences</h3>
+        <p>Visual-first web experiences for creative brands and seasonal festival content.</p>
+        <div class="experience-tags"><span>MASTERART</span><span>UTSAVSANDESH</span></div>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon">🎮</div>
+        <h3>Games & Interactive Projects</h3>
+        <p>Browser-based interactive projects exploring 3D visuals, game interfaces and playful web experiences.</p>
+        <div class="experience-tags"><span>NEON RUSH 3D</span><span>PLAY ZONE</span></div>
+      </article>
     </div>
-    <p class="feedback-note">Note: These are editable placeholders, not actual customer testimonials. Replace them with genuine client feedback before publishing.</p>
+    <p class="experience-note">These highlights describe project categories and work shown in this portfolio. They are not customer testimonials, performance claims or endorsements. Open the Projects section above to explore available previews.</p>
   </div>
 </section>
 
@@ -932,7 +979,11 @@ if (cursorGlow && window.matchMedia("(hover:hover) and (pointer:fine)").matches)
 // Project category filters.
 document.querySelectorAll(".filter-btn").forEach(button => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".filter-btn").forEach(item => item.classList.toggle("active", item === button));
+    document.querySelectorAll(".filter-btn").forEach(item => {
+      const active = item === button;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
     const filter = button.dataset.filter;
     document.querySelectorAll(".project-card").forEach(card => {
       card.classList.toggle("is-hidden", filter !== "all" && card.dataset.category !== filter);
@@ -1549,3 +1600,6 @@ window.addEventListener("load", () => {
 </script>
 </body>
 </html>
+
+
+
